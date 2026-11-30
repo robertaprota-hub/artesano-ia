@@ -1,11 +1,65 @@
 {
- "atualizado": "29/11 22h53",
- "janela": 1,
+ "atualizado": "30/11 18h30",
+ "janela": 3,
  "resumo": {
-  "data": "29/11/2026",
-  "hora": "22h53",
-  "periodo": "ontem",
-  "itens": []
+  "data": "30/11/2026",
+  "hora": "18h30",
+  "periodo": "sexta a domingo",
+  "itens": [
+   {
+    "titulo": "Conexão CBIC: falta pouco para o encontro que debate o futuro da construção",
+    "texto": "Falta pouco para a segunda edição do Conexão CBIC, que acontece nesta terça-feira (1º), em Brasília.",
+    "fontes": [
+     {
+      "nome": "CBIC",
+      "url": "https://cbic.org.br/conexao-cbic-falta-pouco-para-o-encontro-que-debate-o-futuro-da-construcao/"
+     }
+    ]
+   },
+   {
+    "titulo": "CBIC apoia manifesto em defesa da independência das agências reguladoras",
+    "texto": "Publicado nesta quinta-feira (26), por diversas instituições, o manifesto “Regulação é função de Estado, não de governo” defende a independência técnica e decisória das agências reguladoras brasileiras.",
+    "fontes": [
+     {
+      "nome": "CBIC",
+      "url": "https://cbic.org.br/cbic-apoia-manifesto-em-defesa-da-independencia-das-agencias-reguladoras/"
+     }
+    ]
+   },
+   {
+    "titulo": "Redução da 6&#215;1 tumultua a construção",
+    "texto": "Setor requer mais prazo para lidar com impactos sobre as obras Faltando apenas 13 dias úteis para o fim da escala de trabalho 6&#215;1, a indústria da construção enfrenta grandes dificuldades para se adaptar à jornada de 42 horas semanais, com 2 dias de Descanso Semanal Remunerado.",
+    "fontes": [
+     {
+      "nome": "SindusCon-SP",
+      "url": "https://sindusconsp.com.br/reducao-da-6x1-tumultua-a-construcao/"
+     }
+    ]
+   },
+   {
+    "titulo": "CBIC debate produtividade e gestão de projetos industriais no Megaobra 2026",
+    "texto": "A produtividade e os desafios da gestão no setor de obras industriais foram temas de dois painéis promovidos pela Comissão de Obras Industriais e Corporativas da Câmara Brasileira da Indústria da…",
+    "fontes": [
+     {
+      "nome": "CBIC",
+      "url": "https://cbic.org.br/cbic-debate-produtividade-e-gestao-de-projetos-industriais-no-megaobra-2026/"
+     }
+    ]
+   }
+  ]
  },
- "itens": []
+ "itens": [
+  {
+   "fonte": "SindusCon-SP",
+   "titulo": "SindusCon-SP prestigia festa de 25 anos da ABCIC",
+   "url": "https://sindusconsp.com.br/sinduscon-sp-prestigia-festa-de-25-anos-da-abcic/",
+   "data": "27/11"
+  },
+  {
+   "fonte": "SindusCon-SP",
+   "titulo": "Pessimismo da construção é sinal de alerta",
+   "url": "https://sindusconsp.com.br/pessimismo-da-construcao-e-sinal-de-alerta/",
+   "data": "27/11"
+  }
+ ]
 }
