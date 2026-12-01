@@ -1,65 +1,52 @@
 {
- "atualizado": "30/11 21h01",
- "janela": 3,
+ "atualizado": "30/11 00h49",
+ "janela": 1,
  "resumo": {
-  "data": "30/11/2026",
-  "hora": "21h01",
-  "periodo": "sexta a domingo",
+  "data": "01/12/2026",
+  "hora": "00h49",
+  "periodo": "ontem",
   "itens": [
    {
-    "titulo": "Conexão CBIC: falta pouco para o encontro que debate o futuro da construção",
-    "texto": "Falta pouco para a segunda edição do Conexão CBIC, que acontece nesta terça-feira (1º), em Brasília.",
+    "titulo": "Felipe Melazzo destaca prioridades do CONJUR para a gestão 2026-2029",
+    "texto": "Fortalecer a segurança jurídica, ampliar a previsibilidade dos investimentos e contribuir para o aprimoramento do ambiente regulatório da indústria da construção estão entre os principais…",
     "fontes": [
      {
       "nome": "CBIC",
-      "url": "https://cbic.org.br/conexao-cbic-falta-pouco-para-o-encontro-que-debate-o-futuro-da-construcao/"
+      "url": "https://cbic.org.br/felipe-melazzo-destaca-prioridades-do-conjur-para-a-gestao-2026-2029/"
      }
     ]
    },
    {
-    "titulo": "CBIC apoia manifesto em defesa da independência das agências reguladoras",
-    "texto": "Publicado nesta quinta-feira (26), por diversas instituições, o manifesto “Regulação é função de Estado, não de governo” defende a independência técnica e decisória das agências reguladoras brasileiras.",
+    "titulo": "Brasília recebe nesta terça-feira a segunda edição do Conexão CBIC",
+    "texto": "Autoridades do governo federal, parlamentares e representantes da construção civil estarão reunidos nesta terça-feira (01), em Brasília, para discutir pautas estratégicas para o desenvolvimento do país.",
     "fontes": [
      {
       "nome": "CBIC",
-      "url": "https://cbic.org.br/cbic-apoia-manifesto-em-defesa-da-independencia-das-agencias-reguladoras/"
+      "url": "https://cbic.org.br/brasilia-recebe-nesta-terca-feira-a-segunda-edicao-do-conexao-cbic/"
      }
     ]
    },
    {
-    "titulo": "Redução da 6&#215;1 tumultua a construção",
-    "texto": "Setor requer mais prazo para lidar com impactos sobre as obras Faltando apenas 13 dias úteis para o fim da escala de trabalho 6&#215;1, a indústria da construção enfrenta grandes dificuldades para se adaptar à jornada de 42 horas semanais, com 2 dias de Descanso Semanal Remunerado.",
+    "titulo": "CBIC marca reta final de 2026 com agenda de reuniões institucionais e técnicas",
+    "texto": "A Câmara Brasileira da Indústria da Construção (CBIC) inicia o mês de dezembro com uma ampla agenda de compromissos institucionais e reuniões técnicas.",
     "fontes": [
      {
-      "nome": "SindusCon-SP",
-      "url": "https://sindusconsp.com.br/reducao-da-6x1-tumultua-a-construcao/"
+      "nome": "CBIC",
+      "url": "https://cbic.org.br/cbic-marca-reta-final-de-2026-com-agenda-de-reunioes-institucionais-e-tecnicas/"
      }
     ]
    },
    {
-    "titulo": "CBIC debate produtividade e gestão de projetos industriais no Megaobra 2026",
-    "texto": "A produtividade e os desafios da gestão no setor de obras industriais foram temas de dois painéis promovidos pela Comissão de Obras Industriais e Corporativas da Câmara Brasileira da Indústria da…",
+    "titulo": "Grazon cria Decolar dos seguros imobiliários e oferece sistema completo",
+    "texto": "Multianálise realizada em menos de 10s e agilidade nos processos têm revolucionado mercado de locação&#160;&#160; A contratação da garantia locatícia é uma etapa fundamental na jornada do aluguel.",
     "fontes": [
      {
-      "nome": "CBIC",
-      "url": "https://cbic.org.br/cbic-debate-produtividade-e-gestao-de-projetos-industriais-no-megaobra-2026/"
+      "nome": "Imobi Report",
+      "url": "https://imobireport.com.br/imobiliario/grazon-cria-decolar-dos-seguros-imobiliarios-e-oferece-sistema-completo/"
      }
     ]
    }
   ]
  },
- "itens": [
-  {
-   "fonte": "SindusCon-SP",
-   "titulo": "SindusCon-SP prestigia festa de 25 anos da ABCIC",
-   "url": "https://sindusconsp.com.br/sinduscon-sp-prestigia-festa-de-25-anos-da-abcic/",
-   "data": "27/11"
-  },
-  {
-   "fonte": "SindusCon-SP",
-   "titulo": "Pessimismo da construção é sinal de alerta",
-   "url": "https://sindusconsp.com.br/pessimismo-da-construcao-e-sinal-de-alerta/",
-   "data": "27/11"
-  }
- ]
+ "itens": []
 }
