@@ -1,52 +1,71 @@
 {
- "atualizado": "01/12 06h20",
+ "atualizado": "01/12 02h55",
  "janela": 1,
  "resumo": {
-  "data": "01/12/2026",
-  "hora": "06h20",
+  "data": "02/12/2026",
+  "hora": "02h55",
   "periodo": "ontem",
   "itens": [
    {
-    "titulo": "Felipe Melazzo destaca prioridades do CONJUR para a gestão 2026-2029",
-    "texto": "Fortalecer a segurança jurídica, ampliar a previsibilidade dos investimentos e contribuir para o aprimoramento do ambiente regulatório da indústria da construção estão entre os principais…",
+    "titulo": "Conexão CBIC: segmentos apostam em futuro com industrialização, formação e atração de mão de obra",
+    "texto": "A industrialização dos processos construtivos, o investimento em formação profissional e a atração de mão de obra para a indústria são as apostas de diferentes segmentos da construção que se manifestaram no painel “Produtividade e sustentabilidade na produção habitacional”, no Conexão CBIC 2026.",
     "fontes": [
      {
       "nome": "CBIC",
-      "url": "https://cbic.org.br/felipe-melazzo-destaca-prioridades-do-conjur-para-a-gestao-2026-2029/"
+      "url": "https://cbic.org.br/conexao-cbic-segmentos-apostam-em-futuro-com-industrializacao-formacao-e-atracao-de-mao-de-obra/"
      }
     ]
    },
    {
-    "titulo": "Brasília recebe nesta terça-feira a segunda edição do Conexão CBIC",
-    "texto": "Autoridades do governo federal, parlamentares e representantes da construção civil estarão reunidos nesta terça-feira (01), em Brasília, para discutir pautas estratégicas para o desenvolvimento do país.",
+    "titulo": "Conexão CBIC: setor da construção reforça defesa do adiamento da implantação da reforma tributária em debate com parlamentares",
+    "texto": "Reforma tributária, juros elevados e mudanças na jornada de trabalho estiveram entre os principais temas do painel “Desafios políticos e econômicos para o Brasil em 2027”, realizado nesta terça-feira (1º), durante o Conexão CBIC, em Brasília.",
     "fontes": [
      {
       "nome": "CBIC",
-      "url": "https://cbic.org.br/brasilia-recebe-nesta-terca-feira-a-segunda-edicao-do-conexao-cbic/"
+      "url": "https://cbic.org.br/conexao-cbic-setor-da-construcao-reforca-defesa-do-adiamento-da-implantacao-da-reforma-tributaria-em-debate-com-parlamentares/"
      }
     ]
    },
    {
-    "titulo": "CBIC marca reta final de 2026 com agenda de reuniões institucionais e técnicas",
-    "texto": "A Câmara Brasileira da Indústria da Construção (CBIC) inicia o mês de dezembro com uma ampla agenda de compromissos institucionais e reuniões técnicas.",
+    "titulo": "Conexão CBIC reúne lideranças e autoridades para discutir caminhos da construção em 2027",
+    "texto": "Representantes do setor construção, autoridades públicas e lideranças empresariais se reuniram nesta terça-feira (1º), em Brasília, para a segunda edição do Conexão CBIC.",
     "fontes": [
      {
       "nome": "CBIC",
-      "url": "https://cbic.org.br/cbic-marca-reta-final-de-2026-com-agenda-de-reunioes-institucionais-e-tecnicas/"
+      "url": "https://cbic.org.br/conexao-cbic-reune-liderancas-e-autoridades-para-discutir-caminhos-da-construcao-em-2027/"
      }
     ]
    },
    {
-    "titulo": "Grazon cria Decolar dos seguros imobiliários e oferece sistema completo",
-    "texto": "Multianálise realizada em menos de 10s e agilidade nos processos têm revolucionado mercado de locação&#160;&#160; A contratação da garantia locatícia é uma etapa fundamental na jornada do aluguel.",
+    "titulo": "CUB da construção paulista sobe 0,08% em novembro",
+    "texto": "Variação foi inferior à registrada em outubro; custo dos materiais recuou 0,11% no mês, aponta SindusCon-SP O Custo Unitário Básico (CUB) da construção civil no Estado de São Paulo, referente ao mês…",
     "fontes": [
      {
-      "nome": "Imobi Report",
-      "url": "https://imobireport.com.br/imobiliario/grazon-cria-decolar-dos-seguros-imobiliarios-e-oferece-sistema-completo/"
+      "nome": "SindusCon-SP",
+      "url": "https://sindusconsp.com.br/cub-da-construcao-paulista-sobe-008-em-novembro/"
      }
     ]
    }
   ]
  },
- "itens": []
+ "itens": [
+  {
+   "fonte": "SindusCon-SP",
+   "titulo": "Construção fecha 15,4 mil empregos em outubro",
+   "url": "https://sindusconsp.com.br/construcao-fecha-154-mil-empregos-em-outubro/",
+   "data": "01/12"
+  },
+  {
+   "fonte": "Imobi Report",
+   "titulo": "O que as imobiliárias não sabem sobre o fim da escala 6&#215;1",
+   "url": "https://imobireport.com.br/newsletter-do-imobi/o-que-as-imobiliarias-nao-sabem-sobre-o-fim-da-escala-6x1/",
+   "data": "01/12"
+  },
+  {
+   "fonte": "Imobi Report",
+   "titulo": "A sua imobiliária é uma companhia aérea. E companhia aérea não fabrica avião",
+   "url": "https://imobireport.com.br/imobi-report-opiniao/a-sua-imobiliaria-e-uma-companhia-aerea-e-companhia-aerea-nao-fabrica-aviao/",
+   "data": "01/12"
+  }
+ ]
 }
