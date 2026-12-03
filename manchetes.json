@@ -1,48 +1,48 @@
 {
- "atualizado": "02/12 13h02",
+ "atualizado": "03/12 07h21",
  "janela": 1,
  "resumo": {
-  "data": "02/12/2026",
-  "hora": "13h02",
+  "data": "03/12/2026",
+  "hora": "07h21",
   "periodo": "ontem",
   "itens": [
    {
-    "titulo": "Conexão CBIC: segmentos apostam em futuro com industrialização, formação e atração de mão de obra",
-    "texto": "A industrialização dos processos construtivos, o investimento em formação profissional e a atração de mão de obra para a indústria são as apostas de diferentes segmentos da construção que se manifestaram no painel “Produtividade e sustentabilidade na produção habitacional”, no Conexão CBIC 2026.",
+    "titulo": "Construção cresce 2% no terceiro trimestre do ano em relação aos três meses anteriores",
+    "texto": "A construção cresceu 2% no terceiro trimestre de 2026 em relação aos três meses anteriores.",
     "fontes": [
      {
       "nome": "CBIC",
-      "url": "https://cbic.org.br/conexao-cbic-segmentos-apostam-em-futuro-com-industrializacao-formacao-e-atracao-de-mao-de-obra/"
+      "url": "https://cbic.org.br/construcao-cresce-2-no-terceiro-trimestre-do-ano-em-relacao-aos-tres-meses-anteriores/"
      }
     ]
    },
    {
-    "titulo": "Conexão CBIC: setor da construção reforça defesa do adiamento da implantação da reforma tributária em debate com parlamentares",
-    "texto": "Reforma tributária, juros elevados e mudanças na jornada de trabalho estiveram entre os principais temas do painel “Desafios políticos e econômicos para o Brasil em 2027”, realizado nesta terça-feira (1º), durante o Conexão CBIC, em Brasília.",
+    "titulo": "Planejamento, segurança jurídica e menos burocracia: os desafios para destravar obras públicas",
+    "texto": "A retomada de obras públicas paralisadas e a execução de novos investimentos em infraestrutura exigem planejamento estruturado, segurança jurídica e maior eficiência nos processos de contratação e execução.",
     "fontes": [
      {
       "nome": "CBIC",
-      "url": "https://cbic.org.br/conexao-cbic-setor-da-construcao-reforca-defesa-do-adiamento-da-implantacao-da-reforma-tributaria-em-debate-com-parlamentares/"
+      "url": "https://cbic.org.br/planejamento-seguranca-juridica-e-menos-burocracia-os-desafios-para-destravar-obras-publicas/"
      }
     ]
    },
    {
-    "titulo": "Conexão CBIC reúne lideranças e autoridades para discutir caminhos da construção em 2027",
-    "texto": "Representantes do setor construção, autoridades públicas e lideranças empresariais se reuniram nesta terça-feira (1º), em Brasília, para a segunda edição do Conexão CBIC.",
+    "titulo": "Conexão CBIC: Governo sinaliza manutenção de crédito para o mercado imobiliário apesar de ajuste fiscal",
+    "texto": "Dias após a aprovação do ajuste fiscal no Congresso Nacional, autoridades do governo presentes ao Conexão CBIC, nesta terça-feira (1º/12), confirmaram a manutenção da disponibilidade de funding para o setor habitacional.",
     "fontes": [
      {
       "nome": "CBIC",
-      "url": "https://cbic.org.br/conexao-cbic-reune-liderancas-e-autoridades-para-discutir-caminhos-da-construcao-em-2027/"
+      "url": "https://cbic.org.br/conexao-cbic-governo-sinaliza-manutencao-de-credito-para-o-mercado-imobiliario-apesar-de-ajuste-fiscal/"
      }
     ]
    },
    {
-    "titulo": "CUB da construção paulista sobe 0,08% em novembro",
-    "texto": "Variação foi inferior à registrada em outubro; custo dos materiais recuou 0,11% no mês, aponta SindusCon-SP O Custo Unitário Básico (CUB) da construção civil no Estado de São Paulo, referente ao mês…",
+    "titulo": "Incorporadoras e administradoras devem atuar juntas desde a concepção do empreendimento, defendem vice-presidentes do Secovi-SP",
+    "texto": "Rodrigo Abrahão e Moira Toledo afirmaram que o cliente é o mesmo do estande de vendas à gestão do condomínio e que boa parte dos problemas da entrega pode ser [&#8230;]",
     "fontes": [
      {
-      "nome": "SindusCon-SP",
-      "url": "https://sindusconsp.com.br/cub-da-construcao-paulista-sobe-008-em-novembro/"
+      "nome": "Secovi-SP",
+      "url": "https://secovi.com.br/incorporadoras-e-administradoras-devem-atuar-juntas-desde-a-concepcao-do-empreendimento-defendem-vice-presidentes-do-secovi-sp/"
      }
     ]
    }
@@ -50,22 +50,34 @@
  },
  "itens": [
   {
+   "fonte": "Secovi-SP",
+   "titulo": "NPS de condomínio com síndico bem avaliado chega a 72, contra média de 13, aponta pesquisa do SíndicoNet",
+   "url": "https://secovi.com.br/nps-de-condominio-com-sindico-bem-avaliado-chega-a-72-contra-media-de-13-aponta-pesquisa-do-sindiconet/",
+   "data": "02/12"
+  },
+  {
+   "fonte": "Secovi-SP",
+   "titulo": "“A pessoa não compra tijolo, ela compra sonho”, diz diretor da Lello ao defender que o condomínio seja pensado desde o projeto",
+   "url": "https://secovi.com.br/a-pessoa-nao-compra-tijolo-ela-compra-sonho-diz-diretor-da-lello-ao-defender-que-o-condominio-seja-pensado-desde-o-projeto/",
+   "data": "02/12"
+  },
+  {
    "fonte": "SindusCon-SP",
-   "titulo": "Construção fecha 15,4 mil empregos em outubro",
-   "url": "https://sindusconsp.com.br/construcao-fecha-154-mil-empregos-em-outubro/",
-   "data": "01/12"
+   "titulo": "Diretores regionais debatem Jornadas de Habitação",
+   "url": "https://sindusconsp.com.br/diretores-regionais-debatem-jornadas-de-habitacao/",
+   "data": "02/12"
   },
   {
-   "fonte": "Imobi Report",
-   "titulo": "O que as imobiliárias não sabem sobre o fim da escala 6&#215;1",
-   "url": "https://imobireport.com.br/newsletter-do-imobi/o-que-as-imobiliarias-nao-sabem-sobre-o-fim-da-escala-6x1/",
-   "data": "01/12"
+   "fonte": "SindusCon-SP",
+   "titulo": "PIB da construção cresce 2% no terceiro trimestre, enquanto economia brasileira recua 0,4%",
+   "url": "https://sindusconsp.com.br/pib-da-construcao-cresce-2-no-terceiro-trimestre-enquanto-economia-brasileira-recua-04/",
+   "data": "02/12"
   },
   {
-   "fonte": "Imobi Report",
-   "titulo": "A sua imobiliária é uma companhia aérea. E companhia aérea não fabrica avião",
-   "url": "https://imobireport.com.br/imobi-report-opiniao/a-sua-imobiliaria-e-uma-companhia-aerea-e-companhia-aerea-nao-fabrica-aviao/",
-   "data": "01/12"
+   "fonte": "SindusCon-SP",
+   "titulo": "Coletiva de Imprensa 2026",
+   "url": "https://sindusconsp.com.br/coletiva-de-imprensa-2026/",
+   "data": "02/12"
   }
  ]
 }
