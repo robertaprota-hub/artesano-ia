@@ -1,9 +1,9 @@
 {
- "atualizado": "03/12 12h50",
+ "atualizado": "03/12 15h00",
  "janela": 1,
  "resumo": {
   "data": "03/12/2026",
-  "hora": "12h50",
+  "hora": "15h00",
   "periodo": "ontem",
   "itens": [
    {
@@ -77,6 +77,12 @@
    "fonte": "SindusCon-SP",
    "titulo": "Entidades empresariais apoiam indicação de Trabuco",
    "url": "https://sindusconsp.com.br/entidades-empresariais-apoiam-indicacao-de-trabuco/",
+   "data": "02/12"
+  },
+  {
+   "fonte": "Imobi Report",
+   "titulo": "O melhor presente de fim de ano pode ser a chave da casa própria",
+   "url": "https://imobireport.com.br/imobi-report-opiniao/o-melhor-presente-de-fim-de-ano-pode-ser-a-chave-da-casa-propria/",
    "data": "02/12"
   }
  ]
