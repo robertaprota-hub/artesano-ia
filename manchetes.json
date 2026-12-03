@@ -1,9 +1,9 @@
 {
- "atualizado": "03/12 10h17",
+ "atualizado": "03/12 12h50",
  "janela": 1,
  "resumo": {
   "data": "03/12/2026",
-  "hora": "10h17",
+  "hora": "12h50",
   "periodo": "ontem",
   "itens": [
    {
@@ -37,12 +37,12 @@
     ]
    },
    {
-    "titulo": "Incorporadoras e administradoras devem atuar juntas desde a concepção do empreendimento, defendem vice-presidentes do Secovi-SP",
-    "texto": "Rodrigo Abrahão e Moira Toledo afirmaram que o cliente é o mesmo do estande de vendas à gestão do condomínio e que boa parte dos problemas da entrega pode ser [&#8230;]",
+    "titulo": "NPS de condomínio com síndico bem avaliado chega a 72, contra média de 13, aponta pesquisa do SíndicoNet",
+    "texto": "Catarina Anderáos, editora-chefe do SíndicoNet e síndica moradora, apresentou dados do Raio-X SíndicoNet sobre a percepção dos moradores; Roberto Viegas, jornalista e consultor, defendeu que a…",
     "fontes": [
      {
       "nome": "Secovi-SP",
-      "url": "https://secovi.com.br/incorporadoras-e-administradoras-devem-atuar-juntas-desde-a-concepcao-do-empreendimento-defendem-vice-presidentes-do-secovi-sp/"
+      "url": "https://secovi.com.br/nps-de-condominio-com-sindico-bem-avaliado-chega-a-72-contra-media-de-13-aponta-pesquisa-do-sindiconet/"
      }
     ]
    }
@@ -51,14 +51,14 @@
  "itens": [
   {
    "fonte": "Secovi-SP",
-   "titulo": "NPS de condomínio com síndico bem avaliado chega a 72, contra média de 13, aponta pesquisa do SíndicoNet",
-   "url": "https://secovi.com.br/nps-de-condominio-com-sindico-bem-avaliado-chega-a-72-contra-media-de-13-aponta-pesquisa-do-sindiconet/",
+   "titulo": "“A pessoa não compra tijolo, ela compra sonho”, diz diretor da Lello ao defender que o condomínio seja pensado desde o projeto",
+   "url": "https://secovi.com.br/a-pessoa-nao-compra-tijolo-ela-compra-sonho-diz-diretor-da-lello-ao-defender-que-o-condominio-seja-pensado-desde-o-projeto/",
    "data": "02/12"
   },
   {
    "fonte": "Secovi-SP",
-   "titulo": "“A pessoa não compra tijolo, ela compra sonho”, diz diretor da Lello ao defender que o condomínio seja pensado desde o projeto",
-   "url": "https://secovi.com.br/a-pessoa-nao-compra-tijolo-ela-compra-sonho-diz-diretor-da-lello-ao-defender-que-o-condominio-seja-pensado-desde-o-projeto/",
+   "titulo": "Para head de CX da Cyrela, NPS é só um farol: avisa da febre, mas o diagnóstico exige um conjunto de indicadores",
+   "url": "https://secovi.com.br/para-head-de-cx-da-cyrela-nps-e-so-um-farol-avisa-da-febre-mas-o-diagnostico-exige-um-conjunto-de-indicadores/",
    "data": "02/12"
   },
   {
