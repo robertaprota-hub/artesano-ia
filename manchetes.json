@@ -1,48 +1,48 @@
 {
- "atualizado": "03/12 17h30",
+ "atualizado": "04/12 14h08",
  "janela": 1,
  "resumo": {
-  "data": "03/12/2026",
-  "hora": "17h30",
+  "data": "04/12/2026",
+  "hora": "14h08",
   "periodo": "ontem",
   "itens": [
    {
-    "titulo": "Construção cresce 2% no terceiro trimestre do ano em relação aos três meses anteriores",
-    "texto": "A construção cresceu 2% no terceiro trimestre de 2026 em relação aos três meses anteriores.",
+    "titulo": "Reforma Tributária: decreto altera regras da CBS para a construção civil e o mercado imobiliário",
+    "texto": "O governo federal publicou, nesta quarta-feira (2), em edição extra do Diário Oficial da União (DOU), o Decreto nº 13.194/2026, que altera a regulamentação da Contribuição Social sobre Bens e Serviços (CBS).",
     "fontes": [
      {
       "nome": "CBIC",
-      "url": "https://cbic.org.br/construcao-cresce-2-no-terceiro-trimestre-do-ano-em-relacao-aos-tres-meses-anteriores/"
+      "url": "https://cbic.org.br/reforma-tributaria-decreto-altera-regras-da-cbs-para-a-construcao-civil-e-o-mercado-imobiliario/"
      }
     ]
    },
    {
-    "titulo": "Planejamento, segurança jurídica e menos burocracia: os desafios para destravar obras públicas",
-    "texto": "A retomada de obras públicas paralisadas e a execução de novos investimentos em infraestrutura exigem planejamento estruturado, segurança jurídica e maior eficiência nos processos de contratação e execução.",
+    "titulo": "CBIC reforça preocupação com reforma tributária, redução da jornada e juros elevados em reunião da CII",
+    "texto": "Os desafios para a implementação da reforma tributária, os impactos da redução da jornada de trabalho e o cenário de juros elevados estiveram no centro das discussões da reunião da Comissão da…",
     "fontes": [
      {
       "nome": "CBIC",
-      "url": "https://cbic.org.br/planejamento-seguranca-juridica-e-menos-burocracia-os-desafios-para-destravar-obras-publicas/"
+      "url": "https://cbic.org.br/cbic-reforca-preocupacao-com-reforma-tributaria-reducao-da-jornada-e-juros-elevados-em-reuniao-da-cii/"
      }
     ]
    },
    {
-    "titulo": "Conexão CBIC: Governo sinaliza manutenção de crédito para o mercado imobiliário apesar de ajuste fiscal",
-    "texto": "Dias após a aprovação do ajuste fiscal no Congresso Nacional, autoridades do governo presentes ao Conexão CBIC, nesta terça-feira (1º/12), confirmaram a manutenção da disponibilidade de funding para o setor habitacional.",
+    "titulo": "CBIC discute soluções de funding para a habitação de interesse social",
+    "texto": "A reunião da Comissão de Habitação de Interesse Social da Câmara Brasileira da Indústria da Construção (CBIC) debateu, nesta quarta-feira (02), na sede da entidade, em Brasília, oportunidades e possibilidades de funding para o segmento, com representantes do setor e do governo federal.",
     "fontes": [
      {
       "nome": "CBIC",
-      "url": "https://cbic.org.br/conexao-cbic-governo-sinaliza-manutencao-de-credito-para-o-mercado-imobiliario-apesar-de-ajuste-fiscal/"
+      "url": "https://cbic.org.br/cbic-discute-solucoes-de-funding-para-a-habitacao-de-interesse-social/"
      }
     ]
    },
    {
-    "titulo": "NPS de condomínio com síndico bem avaliado chega a 72, contra média de 13, aponta pesquisa do SíndicoNet",
-    "texto": "Catarina Anderáos, editora-chefe do SíndicoNet e síndica moradora, apresentou dados do Raio-X SíndicoNet sobre a percepção dos moradores; Roberto Viegas, jornalista e consultor, defendeu que a…",
+    "titulo": "XP Asset amplia atuação no Rio com R$ 240 milhões em investimentos imobiliários",
+    "texto": "Recursos dos fundos Habitat financiam três projetos residenciais da incorporadora Performance, que somam 310 unidades e têm Valor Geral de Vendas (VGV) estimado em R$ 460 milhões The post XP Asset amplia atuação no Rio com R$ 240 milhões em investimentos imobiliários appeared first on InfoMoney .",
     "fontes": [
      {
-      "nome": "Secovi-SP",
-      "url": "https://secovi.com.br/nps-de-condominio-com-sindico-bem-avaliado-chega-a-72-contra-media-de-13-aponta-pesquisa-do-sindiconet/"
+      "nome": "InfoMoney",
+      "url": "https://www.infomoney.com.br/onde-investir/xp-asset-amplia-atuacao-no-rio-com-r-240-milhoes-em-investimentos-imobiliarios/"
      }
     ]
    }
@@ -50,40 +50,22 @@
  },
  "itens": [
   {
-   "fonte": "Secovi-SP",
-   "titulo": "“A pessoa não compra tijolo, ela compra sonho”, diz diretor da Lello ao defender que o condomínio seja pensado desde o projeto",
-   "url": "https://secovi.com.br/a-pessoa-nao-compra-tijolo-ela-compra-sonho-diz-diretor-da-lello-ao-defender-que-o-condominio-seja-pensado-desde-o-projeto/",
-   "data": "02/12"
-  },
-  {
-   "fonte": "Secovi-SP",
-   "titulo": "Para head de CX da Cyrela, NPS é só um farol: avisa da febre, mas o diagnóstico exige um conjunto de indicadores",
-   "url": "https://secovi.com.br/para-head-de-cx-da-cyrela-nps-e-so-um-farol-avisa-da-febre-mas-o-diagnostico-exige-um-conjunto-de-indicadores/",
-   "data": "02/12"
-  },
-  {
-   "fonte": "SindusCon-SP",
-   "titulo": "Diretores regionais debatem Jornadas de Habitação",
-   "url": "https://sindusconsp.com.br/diretores-regionais-debatem-jornadas-de-habitacao/",
-   "data": "02/12"
-  },
-  {
-   "fonte": "SindusCon-SP",
-   "titulo": "PIB da construção cresce 2% no terceiro trimestre, enquanto economia brasileira recua 0,4%",
-   "url": "https://sindusconsp.com.br/pib-da-construcao-cresce-2-no-terceiro-trimestre-enquanto-economia-brasileira-recua-04/",
-   "data": "02/12"
-  },
-  {
-   "fonte": "SindusCon-SP",
-   "titulo": "Entidades empresariais apoiam indicação de Trabuco",
-   "url": "https://sindusconsp.com.br/entidades-empresariais-apoiam-indicacao-de-trabuco/",
-   "data": "02/12"
-  },
-  {
    "fonte": "Imobi Report",
-   "titulo": "O melhor presente de fim de ano pode ser a chave da casa própria",
-   "url": "https://imobireport.com.br/imobi-report-opiniao/o-melhor-presente-de-fim-de-ano-pode-ser-a-chave-da-casa-propria/",
-   "data": "02/12"
+   "titulo": "Para 2027, sua imobiliária precisa de forecast, não de mais uma meta",
+   "url": "https://imobireport.com.br/imobi-report-opiniao/para-2027-sua-imobiliaria-precisa-de-forecast-nao-de-mais-uma-meta/",
+   "data": "03/12"
+  },
+  {
+   "fonte": "SindusCon-SP",
+   "titulo": "Construção fecha outubro com saldo negativo em sete das 11 Regionais do SindusCon-SP",
+   "url": "https://sindusconsp.com.br/construcao-fecha-outubro-com-saldo-negativo-em-sete-das-11-regionais-do-sinduscon-sp/",
+   "data": "03/12"
+  },
+  {
+   "fonte": "SindusCon-SP",
+   "titulo": "Senai-SP e Sesi-SP abrem novas licitações",
+   "url": "https://sindusconsp.com.br/senai-sp-e-sesi-sp-abrem-novas-licitacoes-11/",
+   "data": "03/12"
   }
  ]
 }
