@@ -1,71 +1,42 @@
 {
- "atualizado": "07/12 23h57",
- "janela": 3,
+ "atualizado": "07/12 01h56",
+ "janela": 1,
  "resumo": {
-  "data": "07/12/2026",
-  "hora": "23h57",
-  "periodo": "sexta a domingo",
+  "data": "08/12/2026",
+  "hora": "01h56",
+  "periodo": "ontem",
   "itens": [
    {
-    "titulo": "Como investir em imóveis em 2027: Patria e XP analisam as oportunidades do setor",
-    "texto": "Painel do Onde Investir 2027 reúne executivos da XP e do Patria para discutir perspectivas para fundos imobiliários, imóveis, ações e outros ativos do setor, em meio à Selic de 13,75% ao ano The post…",
-    "fontes": [
-     {
-      "nome": "InfoMoney",
-      "url": "https://www.infomoney.com.br/onde-investir/onde-investir-imoveis-2027-fiis-acoes/"
-     }
-    ]
-   },
-   {
-    "titulo": "Reforma Tributária: definição da alíquota da CBS entra na pauta do Senado",
-    "texto": "A Comissão de Assuntos Econômicos (CAE) do Senado Federal incluiu na pauta da próxima terça-feira (8), às 10h, a matéria que subsidiará a definição da alíquota de referência da Contribuição Social sobre Bens e Serviços (CBS) para 2027.",
+    "titulo": "Segurança no trabalho é fator estratégico para produtividade e competitividade na construção",
+    "texto": "A proteção da vida e da integridade física dos trabalhadores é uma prioridade para a indústria da construção.",
     "fontes": [
      {
       "nome": "CBIC",
-      "url": "https://cbic.org.br/reforma-tributaria-definicao-da-aliquota-da-cbs-entra-na-pauta-do-senado/"
+      "url": "https://cbic.org.br/seguranca-no-trabalho-e-fator-estrategico-para-produtividade-e-competitividade-na-construcao/"
      }
     ]
    },
    {
-    "titulo": "Portaria do MTE detalha regras da escala 5&#215;2 e compensação de repousos semanais",
-    "texto": "O Ministério do Trabalho e Emprego (MTE) publicou, nesta quinta-feira (3), em edição extra do Diário Oficial da União, a Portaria nº 2.141/2026, com disposições complementares à regulamentação da Emenda Constitucional nº 141/2026.",
+    "titulo": "SindusCon-SP e Sintracon-SP assinam Aditivo",
+    "texto": "Convenção Coletiva é adaptada à redução da escala de trabalho Com o objetivo de adequar a Convenção Coletiva de Trabalho à legislação e às decisões do STF sobre a redução da escala de trabalho, o…",
     "fontes": [
      {
-      "nome": "CBIC",
-      "url": "https://cbic.org.br/portaria-do-mte-detalha-regras-da-escala-5x2-e-compensacao-de-repousos-semanais/"
+      "nome": "SindusCon-SP",
+      "url": "https://sindusconsp.com.br/sinduscon-sp-e-sintracon-sp-assinam-aditivo/"
      }
     ]
    },
    {
-    "titulo": "Participação de solteiros em multipropriedades cresce 68% no Brasil",
-    "texto": "No Brasil, o segmento de multipropriedade contabiliza 224 empreendimentos distribuídos em 99 cidades de 18 estados, somando pouco mais de 44 mil unidades habitacionais e um VGV potencial de R$ 100 bilhões em 2026.",
+    "titulo": "Superlógica contrata ex-CEO da Kenlo como diretor de relacionamento e captação de clientes",
+    "texto": "A Superlógica contratou José Eduardo Andrade Junior para o cargo de diretor de Relacionamento e Captação de Clientes.",
     "fontes": [
      {
       "nome": "Imobi Report",
-      "url": "https://imobireport.com.br/incorporacao/participacao-de-solteiros-em-multipropriedades-cresce-68-no-brasil/"
+      "url": "https://imobireport.com.br/imobiliario/superlogica-contrata-ex-ceo-da-kenlo-como-diretor-de-relacionamento-e-captacao-de-clientes/"
      }
     ]
    }
   ]
  },
- "itens": [
-  {
-   "fonte": "CBIC",
-   "titulo": "Projeto CBIC Vícios Construtivos e Garantias Pós-Obra define prioridades para 2027",
-   "url": "https://cbic.org.br/projeto-cbic-vicios-construtivos-e-garantias-pos-obra-define-prioridades-para-2027/",
-   "data": "04/12"
-  },
-  {
-   "fonte": "InfoMoney",
-   "titulo": "Analistas elegem 10 fundos imobiliários para investir até o fim do ano; veja lista",
-   "url": "https://www.infomoney.com.br/onde-investir/analistas-elegem-10-fundos-imobiliarios-para-investir-ate-o-fim-do-ano-veja-lista/",
-   "data": "04/12"
-  },
-  {
-   "fonte": "SindusCon-SP",
-   "titulo": "A construção e a crise climática",
-   "url": "https://sindusconsp.com.br/a-construcao-e-a-crise-climatica/",
-   "data": "04/12"
-  }
- ]
+ "itens": []
 }
