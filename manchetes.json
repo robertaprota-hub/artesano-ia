@@ -1,32 +1,71 @@
 {
- "atualizado": "08/12 22h47",
+ "atualizado": "08/12 01h41",
  "janela": 1,
  "resumo": {
-  "data": "08/12/2026",
-  "hora": "22h47",
+  "data": "09/12/2026",
+  "hora": "01h41",
   "periodo": "ontem",
   "itens": [
    {
-    "titulo": "Segurança no trabalho é fator estratégico para produtividade e competitividade na construção",
-    "texto": "A proteção da vida e da integridade física dos trabalhadores é uma prioridade para a indústria da construção.",
+    "titulo": "Após anúncio de medidas do governo federal, CBIC defende equilíbrio fiscal sem comprometer o crédito imobiliário",
+    "texto": "O governo federal anunciou, nesta segunda-feira (7/12), uma nova rodada de medidas de ajuste fiscal para 2027, estimada em cerca de R$ 100 bilhões pela equipe econômica.",
     "fontes": [
      {
       "nome": "CBIC",
-      "url": "https://cbic.org.br/seguranca-no-trabalho-e-fator-estrategico-para-produtividade-e-competitividade-na-construcao/"
+      "url": "https://cbic.org.br/apos-anuncio-de-medidas-do-governo-federal-cbic-defende-equilibrio-fiscal-sem-comprometer-o-credito-imobiliario/"
      }
     ]
    },
    {
-    "titulo": "Superlógica contrata ex-CEO da Kenlo como diretor de relacionamento e captação de clientes",
-    "texto": "A Superlógica contratou José Eduardo Andrade Junior para o cargo de diretor de Relacionamento e Captação de Clientes.",
+    "titulo": "Deu na mídia: Presidente da CBIC destaca desafios e perspectivas da construção civil para 2027 na Jovem Pan News",
+    "texto": "O presidente da Câmara Brasileira da Indústria da Construção (CBIC), Eduardo Aroeira, foi entrevistado nesta terça-feira (8) pela Jovem Pan News e falou sobre as perspectivas para a construção civil em 2027.",
+    "fontes": [
+     {
+      "nome": "CBIC",
+      "url": "https://cbic.org.br/presidente-da-cbic-destaca-desafios-e-perspectivas-da-construcao-civil-para-2027-na-jovem-pan-news/"
+     }
+    ]
+   },
+   {
+    "titulo": "Google vai elevar custo dos anúncios em quase 15%",
+    "texto": "Conheça as 100 Pessoas Mais Influentes do Mercado Imobiliário em 2026.",
     "fontes": [
      {
       "nome": "Imobi Report",
-      "url": "https://imobireport.com.br/imobiliario/superlogica-contrata-ex-ceo-da-kenlo-como-diretor-de-relacionamento-e-captacao-de-clientes/"
+      "url": "https://imobireport.com.br/newsletter-do-imobi/google-vai-elevar-custo-dos-anuncios-em-quase-15/"
+     }
+    ]
+   },
+   {
+    "titulo": "Confraternização na Regional Campinas reúne secretários e o presidente da Câmara",
+    "texto": "Evento também contou com pesquisa do mercado imobiliário A confraternização de encerramento do ano da Regional Campinas do SindusCon-SP, em 3 de dezembro, contou as presenças dos associados e…",
+    "fontes": [
+     {
+      "nome": "SindusCon-SP",
+      "url": "https://sindusconsp.com.br/confraternizacao-na-regional-campinas-reune-secretarios-e-o-presidente-da-camara/"
      }
     ]
    }
   ]
  },
- "itens": []
+ "itens": [
+  {
+   "fonte": "CBIC",
+   "titulo": "CBIC conhece soluções tecnológicas no SENAI e debate formação de profissionais para a construção",
+   "url": "https://cbic.org.br/cbic-conhece-solucoes-tecnologicas-no-senai-e-debate-formacao-de-profissionais-para-a-construcao/",
+   "data": "08/12"
+  },
+  {
+   "fonte": "SindusCon-SP",
+   "titulo": "Plataforma Construção Sustentável do SindusCon-SP é premiada",
+   "url": "https://sindusconsp.com.br/plataforma-construcao-sustentavel-do-sinduscon-sp-e-premiada/",
+   "data": "08/12"
+  },
+  {
+   "fonte": "SindusCon-SP",
+   "titulo": "Não basta dizer “eu não bato em mulher”",
+   "url": "https://sindusconsp.com.br/nao-basta-dizer-eu-nao-bato-em-mulher/",
+   "data": "08/12"
+  }
+ ]
 }
