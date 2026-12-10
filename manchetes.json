@@ -1,48 +1,48 @@
 {
- "atualizado": "09/12 22h26",
+ "atualizado": "09/12 01h06",
  "janela": 1,
  "resumo": {
-  "data": "09/12/2026",
-  "hora": "22h26",
+  "data": "10/12/2026",
+  "hora": "01h06",
   "periodo": "ontem",
   "itens": [
    {
-    "titulo": "Após anúncio de medidas do governo federal, CBIC defende equilíbrio fiscal sem comprometer o crédito imobiliário",
-    "texto": "O governo federal anunciou, nesta segunda-feira (7/12), uma nova rodada de medidas de ajuste fiscal para 2027, estimada em cerca de R$ 100 bilhões pela equipe econômica.",
+    "titulo": "Juros seguem em 13,75% e CBIC avalia cenário restritivo para a construção",
+    "texto": "A manutenção da taxa Selic em 13,75% ao ano pelo Comitê de Política Monetária (Copom), na última reunião de 2026, que aconteceu nesta quarta (09), prolonga o cenário de juros elevados e prolonga um ambiente restritivo para a construção.",
     "fontes": [
      {
       "nome": "CBIC",
-      "url": "https://cbic.org.br/apos-anuncio-de-medidas-do-governo-federal-cbic-defende-equilibrio-fiscal-sem-comprometer-o-credito-imobiliario/"
+      "url": "https://cbic.org.br/juros-seguem-em-1375-e-cbic-avalia-cenario-restritivo-para-a-construcao/"
      }
     ]
    },
    {
-    "titulo": "Deu na mídia: Presidente da CBIC destaca desafios e perspectivas da construção civil para 2027 na Jovem Pan News",
-    "texto": "O presidente da Câmara Brasileira da Indústria da Construção (CBIC), Eduardo Aroeira, foi entrevistado nesta terça-feira (8) pela Jovem Pan News e falou sobre as perspectivas para a construção civil em 2027.",
+    "titulo": "MTE lança CANPAT Construção 2027 com previsão de fiscalizar mais de 6 mil canteiros",
+    "texto": "O Ministério do Trabalho e Emprego (MTE) lançou, nesta terça-feira (8), o projeto CANPAT Construção 2027, iniciativa da Campanha Nacional de Prevenção de Acidentes do Trabalho (CANPAT) voltada ao fortalecimento da segurança e da saúde nos canteiros de obras.",
     "fontes": [
      {
       "nome": "CBIC",
-      "url": "https://cbic.org.br/presidente-da-cbic-destaca-desafios-e-perspectivas-da-construcao-civil-para-2027-na-jovem-pan-news/"
+      "url": "https://cbic.org.br/mte-lanca-canpat-construcao-2027-com-previsao-de-fiscalizar-mais-de-6-mil-canteiros/"
      }
     ]
    },
    {
-    "titulo": "Google vai elevar custo dos anúncios em quase 15%",
-    "texto": "Conheça as 100 Pessoas Mais Influentes do Mercado Imobiliário em 2026.",
+    "titulo": "Abrainc vê em Trabuco chance de avanço fiscal, mas teme tributação das LCIs",
+    "texto": "Presidente da entidade destaca capacidade de articulação do futuro ministro e alerta que tributação das LCIs pode excluir 1,4 milhão de pessoas do crédito imobiliário The post Abrainc vê em Trabuco chance de avanço fiscal, mas teme tributação das LCIs appeared first on InfoMoney .",
     "fontes": [
      {
-      "nome": "Imobi Report",
-      "url": "https://imobireport.com.br/newsletter-do-imobi/google-vai-elevar-custo-dos-anuncios-em-quase-15/"
+      "nome": "InfoMoney",
+      "url": "https://www.infomoney.com.br/politica/abrainc-ve-em-trabuco-chance-de-avanco-fiscal-mas-teme-tributacao-das-lcis/"
      }
     ]
    },
    {
-    "titulo": "CBIC conhece soluções tecnológicas no SENAI e debate formação de profissionais para a construção",
-    "texto": "A falta de profissionais qualificados é um dos desafios na modernização da construção civil.",
+    "titulo": "Regra dos 20% define quais condomínios terão de emitir nota fiscal com IBS e CBS",
+    "texto": "No SindExpert, o advogado Danilo Breve, da VBD Advogados, explicou que o condomínio com ao menos 80% da receita em cotas dos condôminos segue fora do regime.",
     "fontes": [
      {
-      "nome": "CBIC",
-      "url": "https://cbic.org.br/cbic-conhece-solucoes-tecnologicas-no-senai-e-debate-formacao-de-profissionais-para-a-construcao/"
+      "nome": "Secovi-SP",
+      "url": "https://secovi.com.br/regra-dos-20-define-quais-condominios-terao-de-emitir-nota-fiscal-com-ibs-e-cbs/"
      }
     ]
    }
@@ -50,22 +50,46 @@
  },
  "itens": [
   {
-   "fonte": "SindusCon-SP",
-   "titulo": "Plataforma Construção Sustentável do SindusCon-SP é premiada",
-   "url": "https://sindusconsp.com.br/plataforma-construcao-sustentavel-do-sinduscon-sp-e-premiada/",
-   "data": "08/12"
+   "fonte": "CBIC",
+   "titulo": "Renato Correia recebe Prêmio Lucio Costa por sua trajetória em prol do desenvolvimento urbano brasileiro",
+   "url": "https://cbic.org.br/renato-correia-recebe-premio-lucio-costa-por-sua-trajetoria-em-prol-do-desenvolvimento-urbano-brasileiro/",
+   "data": "09/12"
+  },
+  {
+   "fonte": "Imobi Report",
+   "titulo": "Joint venture entre Melnick e Dimas prevê VGVL de R$ 5 bilhões",
+   "url": "https://imobireport.com.br/imobiliario/joint-venture-entre-melnick-e-dimas-preve-vgvl-de-r-5-bilhoes/",
+   "data": "09/12"
+  },
+  {
+   "fonte": "Exame",
+   "titulo": "Nasa anuncia acordo com a Itália para construção da primeira 'casa' na Lua",
+   "url": "https://exame.com/ciencia/nasa-anuncia-acordo-com-a-italia-para-construcao-da-primeira-casa-na-lua/",
+   "data": "09/12"
+  },
+  {
+   "fonte": "Imobi Report",
+   "titulo": "Imobi Report e CUPOLA revelam os “100+ Influentes do Mercado Imobiliário” em 2026",
+   "url": "https://imobireport.com.br/imobiliario/imobi-report-e-cupola-revelam-os-100-influentes-do-mercado-imobiliario-em-2026/",
+   "data": "09/12"
   },
   {
    "fonte": "SindusCon-SP",
-   "titulo": "Não basta dizer “eu não bato em mulher”",
-   "url": "https://sindusconsp.com.br/nao-basta-dizer-eu-nao-bato-em-mulher/",
-   "data": "08/12"
+   "titulo": "PIB da construção deve crescer 1,4% em 2026, projetam SindusCon-SP e FGV IBRE",
+   "url": "https://sindusconsp.com.br/pib-da-construcao-deve-crescer-14-em-2026-projetam-sinduscon-sp-e-fgv-ibre/",
+   "data": "09/12"
   },
   {
-   "fonte": "SindusCon-SP",
-   "titulo": "Cetesb esclarece condicionantes de licença ambiental para destinação de solos da construção",
-   "url": "https://sindusconsp.com.br/cetesb-esclarece-condicionantes-de-licenca-ambiental-para-destinacao-de-solos-da-construcao/",
-   "data": "08/12"
+   "fonte": "InfoMoney",
+   "titulo": "Busca de imóveis por IA cresce 22 vezes no Grupo OLX e acirra disputa por clientes",
+   "url": "https://www.infomoney.com.br/minhas-financas/busca-de-imoveis-por-ia-cresce-22-vezes-no-grupo-olx-e-acirra-disputa-por-clientes/",
+   "data": "09/12"
+  },
+  {
+   "fonte": "Secovi-SP",
+   "titulo": "Tributar CRIs é frear oferta de moradia no Brasil",
+   "url": "https://secovi.com.br/tributar-cris-e-frear-oferta-de-moradia-no-brasil/",
+   "data": "09/12"
   }
  ]
 }
