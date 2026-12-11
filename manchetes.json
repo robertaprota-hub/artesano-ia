@@ -1,48 +1,48 @@
 {
- "atualizado": "10/12 23h51",
+ "atualizado": "10/12 00h20",
  "janela": 1,
  "resumo": {
-  "data": "10/12/2026",
-  "hora": "23h51",
+  "data": "11/12/2026",
+  "hora": "00h20",
   "periodo": "ontem",
   "itens": [
    {
-    "titulo": "Juros seguem em 13,75% e CBIC avalia cenário restritivo para a construção",
-    "texto": "A manutenção da taxa Selic em 13,75% ao ano pelo Comitê de Política Monetária (Copom), na última reunião de 2026, que aconteceu nesta quarta (09), prolonga o cenário de juros elevados e prolonga um ambiente restritivo para a construção.",
-    "fontes": [
-     {
-      "nome": "CBIC",
-      "url": "https://cbic.org.br/juros-seguem-em-1375-e-cbic-avalia-cenario-restritivo-para-a-construcao/"
-     }
-    ]
-   },
-   {
-    "titulo": "MTE lança CANPAT Construção 2027 com previsão de fiscalizar mais de 6 mil canteiros",
-    "texto": "O Ministério do Trabalho e Emprego (MTE) lançou, nesta terça-feira (8), o projeto CANPAT Construção 2027, iniciativa da Campanha Nacional de Prevenção de Acidentes do Trabalho (CANPAT) voltada ao fortalecimento da segurança e da saúde nos canteiros de obras.",
-    "fontes": [
-     {
-      "nome": "CBIC",
-      "url": "https://cbic.org.br/mte-lanca-canpat-construcao-2027-com-previsao-de-fiscalizar-mais-de-6-mil-canteiros/"
-     }
-    ]
-   },
-   {
-    "titulo": "Abrainc vê em Trabuco chance de avanço fiscal, mas teme tributação das LCIs",
-    "texto": "Presidente da entidade destaca capacidade de articulação do futuro ministro e alerta que tributação das LCIs pode excluir 1,4 milhão de pessoas do crédito imobiliário The post Abrainc vê em Trabuco chance de avanço fiscal, mas teme tributação das LCIs appeared first on InfoMoney .",
-    "fontes": [
-     {
-      "nome": "InfoMoney",
-      "url": "https://www.infomoney.com.br/politica/abrainc-ve-em-trabuco-chance-de-avanco-fiscal-mas-teme-tributacao-das-lcis/"
-     }
-    ]
-   },
-   {
-    "titulo": "Regra dos 20% define quais condomínios terão de emitir nota fiscal com IBS e CBS",
-    "texto": "No SindExpert, o advogado Danilo Breve, da VBD Advogados, explicou que o condomínio com ao menos 80% da receita em cotas dos condôminos segue fora do regime.",
+    "titulo": "Capacidade de financiamento deve cair de 10% a 12% em 2027, e planejamento define quem vende mais, avaliam Cyrela e RE/MAX",
+    "texto": "Lígia Costa, da Cyrela, afirmou que o segmento econômico será o mais explorado e que a margem é inegociável; Dário Ferrazzo, da RE/MAX SF, defendeu representação exclusiva, reprecificação de estoque…",
     "fontes": [
      {
       "nome": "Secovi-SP",
-      "url": "https://secovi.com.br/regra-dos-20-define-quais-condominios-terao-de-emitir-nota-fiscal-com-ibs-e-cbs/"
+      "url": "https://secovi.com.br/capacidade-de-financiamento-deve-cair-de-10-a-12-em-2027-e-planejamento-define-quem-vende-mais-avaliam-cyrela-e-re-max/"
+     }
+    ]
+   },
+   {
+    "titulo": "Secovi-SP orienta empresas a priorizar caixa e liquidez em 2027, ano de juros altos e inflação pressionada",
+    "texto": "Na última reunião do ano da vice-presidência de Incorporação e Terrenos Urbanos, lideranças da entidade e convidados apresentaram o cenário econômico, números de vendas e estoques, o desempenho de…",
+    "fontes": [
+     {
+      "nome": "Secovi-SP",
+      "url": "https://secovi.com.br/secovi-sp-orienta-empresas-a-priorizar-caixa-e-liquidez-em-2027-ano-de-juros-altos-e-inflacao-pressionada/"
+     }
+    ]
+   },
+   {
+    "titulo": "CMA lança guia de finanças sustentáveis e debate os desafios da agenda climática para a construção",
+    "texto": "O acesso a recursos para empreendimentos sustentáveis, os desdobramentos da COP31 e a adaptação climática das cidades estiveram no centro das discussões da 4ª Reunião Ordinária de 2026 da Comissão de…",
+    "fontes": [
+     {
+      "nome": "CBIC",
+      "url": "https://cbic.org.br/cma-lanca-guia-de-financas-sustentaveis-e-debate-os-desafios-da-agenda-climatica-para-a-construcao/"
+     }
+    ]
+   },
+   {
+    "titulo": "Com demanda sustentada pelo bônus demográfico, Secovi-SP aposta em inovação coletiva para enfrentar 2027",
+    "texto": "Rodrigo Abrahão, vice-presidente de Empreendedorismo e Inovação, afirmou que a demanda por moradia não falta e que a reforma tributária é prioridade da entidade; Marcus Sarkis, coordenador da…",
+    "fontes": [
+     {
+      "nome": "Secovi-SP",
+      "url": "https://secovi.com.br/com-demanda-sustentada-pelo-bonus-demografico-secovi-sp-aposta-em-inovacao-coletiva-para-enfrentar-2027/"
      }
     ]
    }
@@ -50,40 +50,64 @@
  },
  "itens": [
   {
+   "fonte": "Imobi Report",
+   "titulo": "Seu silêncio sobre a Reforma Tributária é uma oportunidade perdida",
+   "url": "https://imobireport.com.br/imobi-report-opiniao/seu-silencio-sobre-a-reforma-tributaria-e-uma-oportunidade-perdida/",
+   "data": "10/12"
+  },
+  {
    "fonte": "CBIC",
-   "titulo": "Renato Correia recebe Prêmio Lucio Costa por sua trajetória em prol do desenvolvimento urbano brasileiro",
-   "url": "https://cbic.org.br/renato-correia-recebe-premio-lucio-costa-por-sua-trajetoria-em-prol-do-desenvolvimento-urbano-brasileiro/",
-   "data": "09/12"
+   "titulo": "Ajuste fiscal: Congresso Nacional adia sessão conjunta para 15 de dezembro",
+   "url": "https://cbic.org.br/ajuste-fiscal-congresso-nacional-adia-sessao-conjunta-para-15-de-dezembro/",
+   "data": "10/12"
   },
   {
-   "fonte": "Imobi Report",
-   "titulo": "Joint venture entre Melnick e Dimas prevê VGVL de R$ 5 bilhões",
-   "url": "https://imobireport.com.br/imobiliario/joint-venture-entre-melnick-e-dimas-preve-vgvl-de-r-5-bilhoes/",
-   "data": "09/12"
-  },
-  {
-   "fonte": "Imobi Report",
-   "titulo": "Imobi Report e CUPOLA revelam os “100+ Influentes do Mercado Imobiliário” em 2026",
-   "url": "https://imobireport.com.br/imobiliario/imobi-report-e-cupola-revelam-os-100-influentes-do-mercado-imobiliario-em-2026/",
-   "data": "09/12"
-  },
-  {
-   "fonte": "SindusCon-SP",
-   "titulo": "PIB da construção deve crescer 1,4% em 2026, projetam SindusCon-SP e FGV IBRE",
-   "url": "https://sindusconsp.com.br/pib-da-construcao-deve-crescer-14-em-2026-projetam-sinduscon-sp-e-fgv-ibre/",
-   "data": "09/12"
+   "fonte": "CBIC",
+   "titulo": "Reforma Tributária: Senado aprova alíquota de referência da CBS para 2027",
+   "url": "https://cbic.org.br/reforma-tributaria-senado-aprova-aliquota-de-referencia-da-cbs-para-2027/",
+   "data": "10/12"
   },
   {
    "fonte": "InfoMoney",
-   "titulo": "Busca de imóveis por IA cresce 22 vezes no Grupo OLX e acirra disputa por clientes",
-   "url": "https://www.infomoney.com.br/minhas-financas/busca-de-imoveis-por-ia-cresce-22-vezes-no-grupo-olx-e-acirra-disputa-por-clientes/",
-   "data": "09/12"
+   "titulo": "Na contramão do país, Minha Casa Minha Vida desacelera no interior de SP",
+   "url": "https://www.infomoney.com.br/minhas-financas/na-contramao-do-pais-minha-casa-minha-vida-desacelera-no-interior-de-sp/",
+   "data": "10/12"
   },
   {
-   "fonte": "Secovi-SP",
-   "titulo": "Tributar CRIs é frear oferta de moradia no Brasil",
-   "url": "https://secovi.com.br/tributar-cris-e-frear-oferta-de-moradia-no-brasil/",
-   "data": "09/12"
+   "fonte": "Imobi Report",
+   "titulo": "Revelados os 100+ Mais influentes do mercado imobiliário em 2026",
+   "url": "https://imobireport.com.br/imobiliario/revelados-os-100-mais-influentes-do-mercado-imobiliario-em-2026/",
+   "data": "10/12"
+  },
+  {
+   "fonte": "SindusCon-SP",
+   "titulo": "Senai-SP e Sesi-SP abrem novas licitações",
+   "url": "https://sindusconsp.com.br/senai-sp-e-sesi-sp-abrem-novas-licitacoes-12/",
+   "data": "10/12"
+  },
+  {
+   "fonte": "SindusCon-SP",
+   "titulo": "PIB da construção crescerá menos em 2027",
+   "url": "https://sindusconsp.com.br/pib-da-construcao-crescera-menos-em-2027/",
+   "data": "10/12"
+  },
+  {
+   "fonte": "InfoMoney",
+   "titulo": "São Paulo pode ter escassez de novos escritórios de alto padrão, aponta estudo",
+   "url": "https://www.infomoney.com.br/onde-investir/sao-paulo-pode-ter-escassez-de-novos-escritorios-de-alto-padrao-aponta-estudo/",
+   "data": "10/12"
+  },
+  {
+   "fonte": "Imobi Report",
+   "titulo": "No médio e alto padrão, 90% das obras atrasam por indecisão",
+   "url": "https://imobireport.com.br/incorporacao/no-medio-e-alto-padrao-90-das-obras-atrasam-por-indecisao/",
+   "data": "10/12"
+  },
+  {
+   "fonte": "InfoMoney",
+   "titulo": "Classe média perde força e Minha Casa Minha Vida deve ganhar mais espaço em 2027",
+   "url": "https://www.infomoney.com.br/minhas-financas/classe-media-perde-forca-e-minha-casa-minha-vida-deve-ganhar-mais-espaco-em-2027/",
+   "data": "10/12"
   }
  ]
 }
