@@ -1,9 +1,9 @@
 {
- "atualizado": "12/12 05h09",
+ "atualizado": "12/12 07h29",
  "janela": 1,
  "resumo": {
   "data": "12/12/2026",
-  "hora": "05h09",
+  "hora": "07h29",
   "periodo": "ontem",
   "itens": [
    {
@@ -13,6 +13,26 @@
      {
       "nome": "InfoMoney",
       "url": "https://www.infomoney.com.br/onde-investir/onde-investir-2027-imoveis-stock-pickers/"
+     }
+    ]
+   },
+   {
+    "titulo": "SindusCon-SP é um dos vencedores do 16º Prêmio Brasileiro de Design",
+    "texto": "Plataforma Construção Sustentável foi reconhecida na categoria Design de Impacto Social – Meio Ambiente A Plataforma Construção Sustentável, iniciativa do SindusCon-SP, por meio do Comitê de Meio…",
+    "fontes": [
+     {
+      "nome": "SindusCon-SP",
+      "url": "https://sindusconsp.com.br/sinduscon-sp-e-um-dos-vencedores-do-16o-premio-brasileiro-de-design/"
+     }
+    ]
+   },
+   {
+    "titulo": "Redução da escala impacta a construção",
+    "texto": "Aditivos às Convenções Coletivas de Trabalho estão sendo firmados Para se adequar à legislação e às decisões do STF sobre a redução da escala de trabalho, o SindusCon-SP e as entidades…",
+    "fontes": [
+     {
+      "nome": "SindusCon-SP",
+      "url": "https://sindusconsp.com.br/reducao-da-escala-impacta-a-construcao/"
      }
     ]
    }
