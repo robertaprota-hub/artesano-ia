@@ -1,22 +1,11 @@
 {
- "atualizado": "13/12 05h30",
+ "atualizado": "13/12 20h54",
  "janela": 1,
  "resumo": {
   "data": "13/12/2026",
-  "hora": "05h30",
+  "hora": "20h54",
   "periodo": "ontem",
-  "itens": [
-   {
-    "titulo": "Comprou imóvel na planta? Gasto para começar a morar vai de R$ 40 mil a R$ 100 mil",
-    "texto": "ITBI, cartório, acabamentos e móveis encarecem a mudança para o imóvel na planta; poupar durante a obra evita dívidas na entrega das chaves",
-    "fontes": [
-     {
-      "nome": "Exame",
-      "url": "https://exame.com/invest/minhas-financas/comprou-imovel-na-planta-gasto-para-comecar-a-morar-vai-de-r-40-mil-a-r-100-mil/"
-     }
-    ]
-   }
-  ]
+  "itens": []
  },
  "itens": []
 }
