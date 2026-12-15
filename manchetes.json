@@ -1,42 +1,65 @@
 {
- "atualizado": "14/12 05h57",
- "janela": 3,
+ "atualizado": "14/12 02h21",
+ "janela": 1,
  "resumo": {
-  "data": "14/12/2026",
-  "hora": "05h57",
-  "periodo": "sexta a domingo",
+  "data": "15/12/2026",
+  "hora": "02h21",
+  "periodo": "ontem",
   "itens": [
    {
-    "titulo": "Recessão à vista, e FIIs taxados: veja destaques do dia 5 no Onde Investir InfoMoney",
-    "texto": "Raduan, da Genoa, vê Bolsa e câmbio sob pressão e mantém aposta em juros; Patria e XP avaliam o efeito da nova taxação nos fundos imobiliários The post Recessão à vista, e FIIs taxados: veja destaques do dia 5 no Onde Investir InfoMoney appeared first on InfoMoney .",
+    "titulo": "Artigo: O custo oculto da EC 141 – como o divisor 210 e os encargos sociais encarecem em 25% a hora base",
+    "texto": "David Fratel, vice-presidente de política de relações trabalhistas da CBIC A combinação entre a queda das horas produtivas na escala 5x2 e a imposição aritmética do divisor 210 (fase de transição)…",
     "fontes": [
      {
-      "nome": "InfoMoney",
-      "url": "https://www.infomoney.com.br/onde-investir/onde-investir-2027-imoveis-stock-pickers/"
+      "nome": "CBIC",
+      "url": "https://cbic.org.br/artigo-o-custo-oculto-da-ec-141-como-o-divisor-210-e-os-encargos-sociais-encarecem-em-25-a-hora-base/"
      }
     ]
    },
    {
-    "titulo": "SindusCon-SP é um dos vencedores do 16º Prêmio Brasileiro de Design",
-    "texto": "Plataforma Construção Sustentável foi reconhecida na categoria Design de Impacto Social – Meio Ambiente A Plataforma Construção Sustentável, iniciativa do SindusCon-SP, por meio do Comitê de Meio…",
+    "titulo": "Reforma Tributária: novas medidas definem regras para imóveis e alíquota de referência da CBS em 2027",
+    "texto": "A implementação da Reforma Tributária avançou com a publicação de duas medidas de interesse da indústria da construção na última sexta-feira (11).",
     "fontes": [
      {
-      "nome": "SindusCon-SP",
-      "url": "https://sindusconsp.com.br/sinduscon-sp-e-um-dos-vencedores-do-16o-premio-brasileiro-de-design/"
+      "nome": "CBIC",
+      "url": "https://cbic.org.br/reforma-tributaria-novas-medidas-definem-regras-para-imoveis-e-aliquota-de-referencia-da-cbs-em-2027/"
      }
     ]
    },
    {
-    "titulo": "Redução da escala impacta a construção",
-    "texto": "Aditivos às Convenções Coletivas de Trabalho estão sendo firmados Para se adequar à legislação e às decisões do STF sobre a redução da escala de trabalho, o SindusCon-SP e as entidades…",
+    "titulo": "Contratos de locação que nada dizem sobre a Reforma Tributária",
+    "texto": "Em 2027, milhares de contratos de locação assinados sem uma linha sobre IBS e CBS vão exigir um número no boleto e na nota fiscal.",
     "fontes": [
      {
-      "nome": "SindusCon-SP",
-      "url": "https://sindusconsp.com.br/reducao-da-escala-impacta-a-construcao/"
+      "nome": "Imobi Report",
+      "url": "https://imobireport.com.br/imobi-report-opiniao/contratos-de-locacao-que-nada-dizem-sobre-a-reforma-tributaria/"
+     }
+    ]
+   },
+   {
+    "titulo": "DIMOB e Reforma Tributária: o que as imobiliárias precisam resolver antes de janeiro de 2027",
+    "texto": "As novas regras de tributação dos aluguéis exigem uma revisão da gestão imobiliária e criam oportunidades para quem souber antecipar as mudanças.",
+    "fontes": [
+     {
+      "nome": "Imobi Report",
+      "url": "https://imobireport.com.br/imobi-report-opiniao/dimob-e-reforma-tributaria-o-que-as-imobiliarias-precisam-resolver-antes-de-janeiro-de-2027/"
      }
     ]
    }
   ]
  },
- "itens": []
+ "itens": [
+  {
+   "fonte": "CBIC",
+   "titulo": "Radar Trabalhista: PGR se manifesta pelo adiamento da primeira etapa do fim da escala 6&#215;1",
+   "url": "https://cbic.org.br/radar-trabalhista-pgr-se-manifesta-pelo-adiamento-da-primeira-etapa-do-fim-da-escala-6x1/",
+   "data": "14/12"
+  },
+  {
+   "fonte": "Imobi Report",
+   "titulo": "ADEMI-PR pede à Cohapar a retomada dos repasses do Casa Fácil Paraná",
+   "url": "https://imobireport.com.br/incorporacao/ademi-pr-pede-a-cohapar-a-retomada-dos-repasses-do-casa-facil-parana/",
+   "data": "14/12"
+  }
+ ]
 }
