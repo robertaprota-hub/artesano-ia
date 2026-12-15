@@ -1,9 +1,9 @@
 {
- "atualizado": "14/12 02h35",
+ "atualizado": "15/12 03h30",
  "janela": 1,
  "resumo": {
   "data": "15/12/2026",
-  "hora": "02h35",
+  "hora": "03h30",
   "periodo": "ontem",
   "itens": [
    {
@@ -27,39 +27,16 @@
     ]
    },
    {
-    "titulo": "Contratos de locação que nada dizem sobre a Reforma Tributária",
-    "texto": "Em 2027, milhares de contratos de locação assinados sem uma linha sobre IBS e CBS vão exigir um número no boleto e na nota fiscal.",
+    "titulo": "Radar Trabalhista: PGR se manifesta pelo adiamento da primeira etapa do fim da escala 6&#215;1",
+    "texto": "O procurador-Geral da República, Paulo Gonet, manifestou-se favoravelmente ao adiamento da primeira etapa de implementação da EC 141/26, que reduziu a jornada de trabalho e ampliou o repouso semanal remunerado, estabelecendo o fim da escala 6x1.",
     "fontes": [
      {
-      "nome": "Imobi Report",
-      "url": "https://imobireport.com.br/imobi-report-opiniao/contratos-de-locacao-que-nada-dizem-sobre-a-reforma-tributaria/"
-     }
-    ]
-   },
-   {
-    "titulo": "DIMOB e Reforma Tributária: o que as imobiliárias precisam resolver antes de janeiro de 2027",
-    "texto": "As novas regras de tributação dos aluguéis exigem uma revisão da gestão imobiliária e criam oportunidades para quem souber antecipar as mudanças.",
-    "fontes": [
-     {
-      "nome": "Imobi Report",
-      "url": "https://imobireport.com.br/imobi-report-opiniao/dimob-e-reforma-tributaria-o-que-as-imobiliarias-precisam-resolver-antes-de-janeiro-de-2027/"
+      "nome": "CBIC",
+      "url": "https://cbic.org.br/radar-trabalhista-pgr-se-manifesta-pelo-adiamento-da-primeira-etapa-do-fim-da-escala-6x1/"
      }
     ]
    }
   ]
  },
- "itens": [
-  {
-   "fonte": "CBIC",
-   "titulo": "Radar Trabalhista: PGR se manifesta pelo adiamento da primeira etapa do fim da escala 6&#215;1",
-   "url": "https://cbic.org.br/radar-trabalhista-pgr-se-manifesta-pelo-adiamento-da-primeira-etapa-do-fim-da-escala-6x1/",
-   "data": "14/12"
-  },
-  {
-   "fonte": "Imobi Report",
-   "titulo": "ADEMI-PR pede à Cohapar a retomada dos repasses do Casa Fácil Paraná",
-   "url": "https://imobireport.com.br/incorporacao/ademi-pr-pede-a-cohapar-a-retomada-dos-repasses-do-casa-facil-parana/",
-   "data": "14/12"
-  }
- ]
+ "itens": []
 }
