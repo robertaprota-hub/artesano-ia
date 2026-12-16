@@ -1,9 +1,9 @@
 {
- "atualizado": "16/12 06h10",
+ "atualizado": "16/12 15h59",
  "janela": 1,
  "resumo": {
   "data": "16/12/2026",
-  "hora": "06h10",
+  "hora": "15h59",
   "periodo": "ontem",
   "itens": [
    {
@@ -13,16 +13,6 @@
      {
       "nome": "Imobi Report",
       "url": "https://imobireport.com.br/newsletter-do-imobi/imobiliarias-devem-terminar-2026-preparadas-para-a-reforma-tributaria/"
-     }
-    ]
-   },
-   {
-    "titulo": "Opinião: Construção em 2027 – menos euforia, mais fôlego no interior",
-    "texto": "O ano de 2026 mostra que a construção civil aprendeu a avançar mesmo em terreno acidentado.",
-    "fontes": [
-     {
-      "nome": "SindusCon-SP",
-      "url": "https://sindusconsp.com.br/opiniao-construcao-em-2027-menos-euforia-mais-folego-no-interior/"
      }
     ]
    },
@@ -45,16 +35,20 @@
       "url": "https://cbic.org.br/cbic-divulga-manual-de-perguntas-e-respostas-sobre-a-nova-jornada-de-trabalho-e-a-escala-5x2/"
      }
     ]
+   },
+   {
+    "titulo": "Vacância de galpões logísticos cai a 5,1% no Brasil; falta de espaço preocupa mercado",
+    "texto": "O mercado brasileiro de condomínios logísticos enfrenta um cenário de oferta restrita, com taxa de vacância de apenas 5,1% no terceiro trimestre de 2026 The post Vacância de galpões logísticos cai a 5,1% no Brasil; falta de espaço preocupa mercado appeared first on InfoMoney .",
+    "fontes": [
+     {
+      "nome": "InfoMoney",
+      "url": "https://www.infomoney.com.br/onde-investir/vacancia-de-galpoes-logisticos-cai-a-51-no-brasil-falta-de-espaco-preocupa-mercado/"
+     }
+    ]
    }
   ]
  },
  "itens": [
-  {
-   "fonte": "InfoMoney",
-   "titulo": "Vacância de galpões logísticos cai a 5,1% no Brasil; falta de espaço preocupa mercado",
-   "url": "https://www.infomoney.com.br/onde-investir/vacancia-de-galpoes-logisticos-cai-a-51-no-brasil-falta-de-espaco-preocupa-mercado/",
-   "data": "15/12"
-  },
   {
    "fonte": "Secovi-SP",
    "titulo": "Como evitar a violência patrimonial? Conhecer o regime de bens e o valor real do imóvel, diz cofundadora da Brasil M²",
@@ -68,21 +62,9 @@
    "data": "15/12"
   },
   {
-   "fonte": "SindusCon-SP",
-   "titulo": "Olivar Vitale será o novo coordenador do Conjur",
-   "url": "https://sindusconsp.com.br/olivar-vitale-sera-o-novo-coordenador-do-conjur/",
-   "data": "15/12"
-  },
-  {
    "fonte": "InfoMoney",
    "titulo": "Aluguéis sobem 8,64% em 12 meses, mas alta perde força com limite de renda",
    "url": "https://www.infomoney.com.br/minhas-financas/alugueis-sobem-864-em-12-meses-mas-alta-perde-forca-com-limite-de-renda/",
-   "data": "15/12"
-  },
-  {
-   "fonte": "SindusCon-SP",
-   "titulo": "CBIC lança guia de finanças sustentáveis",
-   "url": "https://sindusconsp.com.br/cbic-lanca-guia-de-financas-sustentaveis/",
    "data": "15/12"
   },
   {
