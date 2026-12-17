@@ -1,48 +1,48 @@
 {
- "atualizado": "16/12 22h22",
+ "atualizado": "17/12 12h12",
  "janela": 1,
  "resumo": {
-  "data": "16/12/2026",
-  "hora": "22h22",
+  "data": "17/12/2026",
+  "hora": "12h12",
   "periodo": "ontem",
   "itens": [
    {
-    "titulo": "Imobiliárias devem terminar 2026 preparadas para a Reforma Tributária",
-    "texto": "Compre até 17 de dezembro e garanta sua participação pelo melhor preço.",
-    "fontes": [
-     {
-      "nome": "Imobi Report",
-      "url": "https://imobireport.com.br/newsletter-do-imobi/imobiliarias-devem-terminar-2026-preparadas-para-a-reforma-tributaria/"
-     }
-    ]
-   },
-   {
-    "titulo": "Reforma tributária: o direito a uma transição",
-    "texto": "Setor imobiliário não conta com instrumentos indispensáveis ao cumprimento das novas obrigações tributárias",
-    "fontes": [
-     {
-      "nome": "Secovi-SP",
-      "url": "https://secovi.com.br/reforma-tributaria-o-direito-a-uma-transicao/"
-     }
-    ]
-   },
-   {
-    "titulo": "CBIC divulga manual de perguntas e respostas sobre a nova jornada de trabalho e a escala 5&#215;2",
-    "texto": "Com o objetivo de orientar as empresas da indústria da construção sobre as mudanças na jornada de trabalho e a implementação da escala 5x2, a Câmara Brasileira da Indústria da Construção (CBIC), por…",
+    "titulo": "Substitutivo ao PL da tokenização imobiliária acolhe propostas defendidas pela FNDI/CBIC",
+    "texto": "O substitutivo ao Projeto de Lei nº 3.024/2026, que estabelece regras para a tokenização de direitos imobiliários, incorporou duas propostas apresentadas pelo Fórum Nacional de Desenvolvimento Imobiliário (FNDI), do qual a Câmara Brasileira da Indústria da Construção (CBIC) faz parte.",
     "fontes": [
      {
       "nome": "CBIC",
-      "url": "https://cbic.org.br/cbic-divulga-manual-de-perguntas-e-respostas-sobre-a-nova-jornada-de-trabalho-e-a-escala-5x2/"
+      "url": "https://cbic.org.br/substitutivo-ao-pl-da-tokenizacao-imobiliaria-acolhe-propostas-defendidas-pela-fndi-cbic/"
      }
     ]
    },
    {
-    "titulo": "Vacância de galpões logísticos cai a 5,1% no Brasil; falta de espaço preocupa mercado",
-    "texto": "O mercado brasileiro de condomínios logísticos enfrenta um cenário de oferta restrita, com taxa de vacância de apenas 5,1% no terceiro trimestre de 2026 The post Vacância de galpões logísticos cai a 5,1% no Brasil; falta de espaço preocupa mercado appeared first on InfoMoney .",
+    "titulo": "Setor de loteamentos chega a 2027 com reforma tributária sem sistemas prontos e licenciamento em modernização",
+    "texto": "Em encontro que lançou o livro dos 45 anos da AELO, representantes do Secovi-SP relataram a falta de sistemas prontos para a reforma tributária, e Graprohab, Cetesb e Comgás apresentaram [&#8230;]",
     "fontes": [
      {
-      "nome": "InfoMoney",
-      "url": "https://www.infomoney.com.br/onde-investir/vacancia-de-galpoes-logisticos-cai-a-51-no-brasil-falta-de-espaco-preocupa-mercado/"
+      "nome": "Secovi-SP",
+      "url": "https://secovi.com.br/setor-de-loteamentos-chega-a-2027-com-reforma-tributaria-sem-sistemas-prontos-e-licenciamento-em-modernizaca/"
+     }
+    ]
+   },
+   {
+    "titulo": "CBIC orienta empresas de obras públicas sobre adequação às novas regras da jornada de trabalho",
+    "texto": "A Câmara Brasileira da Indústria da Construção (CBIC), por meio da Comissão de Política de Relações Trabalhistas (CPRT), elaborou um conjunto de orientações para auxiliar as empresas que executam…",
+    "fontes": [
+     {
+      "nome": "CBIC",
+      "url": "https://cbic.org.br/cbic-orienta-empresas-de-obras-publicas-sobre-adequacao-as-novas-regras-da-jornada-de-trabalho/"
+     }
+    ]
+   },
+   {
+    "titulo": "CBIC acompanha implementação da nova jornada de trabalho e reforça orientação ao setor",
+    "texto": "Desde a promulgação da Emenda Constitucional nº 141, em outubro, a Câmara Brasileira da Indústria da Construção (CBIC) vem realizando um trabalho contínuo de acompanhamento e orientação técnica às…",
+    "fontes": [
+     {
+      "nome": "CBIC",
+      "url": "https://cbic.org.br/cbic-acompanha-implementacao-da-nova-jornada-de-trabalho-e-reforca-orientacao-ao-setor/"
      }
     ]
    }
@@ -50,34 +50,34 @@
  },
  "itens": [
   {
-   "fonte": "Secovi-SP",
-   "titulo": "Como evitar a violência patrimonial? Conhecer o regime de bens e o valor real do imóvel, diz cofundadora da Brasil M²",
-   "url": "https://secovi.com.br/como-evitar-a-violencia-patrimonial-conhecer-o-regime-de-bens-e-o-valor-real-do-imovel-diz-cofundadora-da-brasil-m%c2%b2/",
-   "data": "15/12"
-  },
-  {
-   "fonte": "Secovi-SP",
-   "titulo": "\"Eu não fui me moldar nos espaços\": médica tetraplégica fecha evento de mulheres do Secovi-SP",
-   "url": "https://secovi.com.br/eu-nao-fui-me-moldar-nos-espacos-medica-tetraplegica-fecha-evento-de-mulheres-do-secovi-sp/",
-   "data": "15/12"
-  },
-  {
    "fonte": "SindusCon-SP",
-   "titulo": "Olivar Vitale será o novo coordenador do Conjur",
-   "url": "https://sindusconsp.com.br/olivar-vitale-sera-o-novo-coordenador-do-conjur/",
-   "data": "15/12"
+   "titulo": "Reforma tributária: atualização pelo IPCA",
+   "url": "https://sindusconsp.com.br/reforma-tributaria-atualizacao-pelo-ipca/",
+   "data": "16/12"
   },
   {
-   "fonte": "InfoMoney",
-   "titulo": "Aluguéis sobem 8,64% em 12 meses, mas alta perde força com limite de renda",
-   "url": "https://www.infomoney.com.br/minhas-financas/alugueis-sobem-864-em-12-meses-mas-alta-perde-forca-com-limite-de-renda/",
-   "data": "15/12"
+   "fonte": "Secovi-SP",
+   "titulo": "Secovi-SP encerra 2026 com balanço das áreas e prepara a entidade para um 2027 mais desafiador",
+   "url": "https://secovi.com.br/secovi-sp-encerra-2026-com-balanco-das-areas-e-prepara-a-entidade-para-um-2027-mais-desafiador/",
+   "data": "16/12"
   },
   {
    "fonte": "Imobi Report",
-   "titulo": "O que aprendi ao olhar minha imobiliária pelos olhos de outros empresários",
-   "url": "https://imobireport.com.br/imobi-report-opiniao/o-que-aprendi-ao-olhar-minha-imobiliaria-pelos-olhos-de-outros-empresarios/",
-   "data": "15/12"
+   "titulo": "Índice Lastro: novo indicador mede a procura por imóveis todo mês",
+   "url": "https://imobireport.com.br/imobiliario/indice-lastro-novo-indicador-mede-a-procura-por-imoveis-todo-mes/",
+   "data": "16/12"
+  },
+  {
+   "fonte": "Imobi Report",
+   "titulo": "Grupo OLX nomeia Patrícia Schiavo como CCO",
+   "url": "https://imobireport.com.br/imobiliario/grupo-olx-nomeia-patricia-schiavo-como-cco/",
+   "data": "16/12"
+  },
+  {
+   "fonte": "SindusCon-SP",
+   "titulo": "Sesi-SP e Senai-SP abrem novas licitações",
+   "url": "https://sindusconsp.com.br/sesi-sp-e-senai-sp-abrem-novas-licitacoes-4/",
+   "data": "16/12"
   }
  ]
 }
