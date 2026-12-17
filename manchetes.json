@@ -1,9 +1,9 @@
 {
- "atualizado": "17/12 13h28",
+ "atualizado": "17/12 14h11",
  "janela": 1,
  "resumo": {
   "data": "17/12/2026",
-  "hora": "13h28",
+  "hora": "14h11",
   "periodo": "ontem",
   "itens": [
    {
@@ -50,12 +50,6 @@
  },
  "itens": [
   {
-   "fonte": "SindusCon-SP",
-   "titulo": "Reforma tributária: atualização pelo IPCA",
-   "url": "https://sindusconsp.com.br/reforma-tributaria-atualizacao-pelo-ipca/",
-   "data": "16/12"
-  },
-  {
    "fonte": "Secovi-SP",
    "titulo": "Secovi-SP encerra 2026 com balanço das áreas e prepara a entidade para um 2027 mais desafiador",
    "url": "https://secovi.com.br/secovi-sp-encerra-2026-com-balanco-das-areas-e-prepara-a-entidade-para-um-2027-mais-desafiador/",
@@ -71,12 +65,6 @@
    "fonte": "Imobi Report",
    "titulo": "Grupo OLX nomeia Patrícia Schiavo como CCO",
    "url": "https://imobireport.com.br/imobiliario/grupo-olx-nomeia-patricia-schiavo-como-cco/",
-   "data": "16/12"
-  },
-  {
-   "fonte": "SindusCon-SP",
-   "titulo": "Sesi-SP e Senai-SP abrem novas licitações",
-   "url": "https://sindusconsp.com.br/sesi-sp-e-senai-sp-abrem-novas-licitacoes-4/",
    "data": "16/12"
   }
  ]
