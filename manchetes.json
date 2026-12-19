@@ -1,21 +1,11 @@
 {
- "atualizado": "19/12 12h08",
+ "atualizado": "19/12 12h26",
  "janela": 1,
  "resumo": {
   "data": "19/12/2026",
-  "hora": "12h08",
+  "hora": "12h26",
   "periodo": "ontem",
   "itens": [
-   {
-    "titulo": "CCFGTS reduz juros e amplia tetos",
-    "texto": "Valor máximo de aquisição, faixas 1 e 2: R$ 290 mil O Conselho Curador do FGTS, em reunião extraordinária realizada em 17 de dezembro, aprovou o aumento dos limites de aquisição dos imóveis nas…",
-    "fontes": [
-     {
-      "nome": "SindusCon-SP",
-      "url": "https://sindusconsp.com.br/ccfgts-reduz-juros-e-amplia-tetos-2/"
-     }
-    ]
-   },
    {
     "titulo": "As mais lidas do Imobi Report em 2026",
     "texto": "O mercado imobiliário foi impactado por diversos eventos e mudanças ao longo de 2026.",
@@ -33,16 +23,6 @@
      {
       "nome": "Imobi Report",
       "url": "https://imobireport.com.br/imobi-report-opiniao/a-reforma-tributaria-bateu-a-porta-das-imobiliarias-e-a-nota-fiscal-e-apenas-o-comeco/"
-     }
-    ]
-   },
-   {
-    "titulo": "Um obstáculo à produtividade",
-    "texto": "Gruas na cidade de São Paulo sofrem restrições injustificadas Com a redução da escala de trabalho, a utilização de gruas para elevar e movimentar cargas nas obras de edificações será ainda mais necessária.",
-    "fontes": [
-     {
-      "nome": "SindusCon-SP",
-      "url": "https://sindusconsp.com.br/um-obstaculo-a-produtividade/"
      }
     ]
    }
