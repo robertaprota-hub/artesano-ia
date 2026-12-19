@@ -1,83 +1,52 @@
 {
- "atualizado": "18/12 20h34",
+ "atualizado": "19/12 11h22",
  "janela": 1,
  "resumo": {
-  "data": "18/12/2026",
-  "hora": "20h34",
+  "data": "19/12/2026",
+  "hora": "11h22",
   "periodo": "ontem",
   "itens": [
    {
-    "titulo": "Receita detalha regras de transição da Reforma Tributária para a construção civil",
-    "texto": "A adaptação das empresas da construção civil à Reforma Tributária terá mudanças importantes em 2027.",
+    "titulo": "CCFGTS reduz juros e amplia tetos",
+    "texto": "Valor máximo de aquisição, faixas 1 e 2: R$ 290 mil O Conselho Curador do FGTS, em reunião extraordinária realizada em 17 de dezembro, aprovou o aumento dos limites de aquisição dos imóveis nas…",
     "fontes": [
      {
-      "nome": "CBIC",
-      "url": "https://cbic.org.br/receita-detalha-regras-de-transicao-da-reforma-tributaria-para-a-construcao-civil/"
+      "nome": "SindusCon-SP",
+      "url": "https://sindusconsp.com.br/ccfgts-reduz-juros-e-amplia-tetos-2/"
      }
     ]
    },
    {
-    "titulo": "CNPJ técnico começa a ser exigido em 2027; SVN explica quem precisa se cadastrar",
-    "texto": "Cadastro da Receita Federal será exigido de pessoas físicas enquadradas como contribuintes do IBS e da CBS; inscrição não transforma o profissional em empresa The post CNPJ técnico começa a ser exigido em 2027; SVN explica quem precisa se cadastrar appeared first on InfoMoney .",
-    "fontes": [
-     {
-      "nome": "InfoMoney",
-      "url": "https://www.infomoney.com.br/advisor/cnpj-tecnico-2027-quem-precisa-se-cadastrar/"
-     }
-    ]
-   },
-   {
-    "titulo": "Preço é importante para mais de 46% dos compradores no alto padrão",
-    "texto": "Estudo da Morada.ai analisou interações com inteligência artificial entre outubro de 2025 e setembro de 2026 em 17 estados brasileiros O preço foi o tema mais mencionado por potenciais compradores de…",
+    "titulo": "As mais lidas do Imobi Report em 2026",
+    "texto": "O mercado imobiliário foi impactado por diversos eventos e mudanças ao longo de 2026.",
     "fontes": [
      {
       "nome": "Imobi Report",
-      "url": "https://imobireport.com.br/incorporacao/preco-e-importante-para-mais-de-46-dos-compradores-no-alto-padrao/"
+      "url": "https://imobireport.com.br/imobiliario/as-mais-lidas-do-imobi-report-em-2026/"
      }
     ]
    },
    {
-    "titulo": "Secovi-SP estará em recesso de 18/12 a 3/1/2027",
-    "texto": "O Secovi-SP estará em recesso a partir do dia 18/12, retomando suas atividades no dia 4/1/2027 (segunda-feira).",
+    "titulo": "A Reforma Tributária bateu à porta das imobiliárias. E a nota fiscal é apenas o começo",
+    "texto": "Se você é dono de imobiliária, guarde esta data: 1º de janeiro de 2027.",
     "fontes": [
      {
-      "nome": "Secovi-SP",
-      "url": "https://secovi.com.br/secovi-sp-estara-em-recesso-de-18-12-a-3-1-2026/"
+      "nome": "Imobi Report",
+      "url": "https://imobireport.com.br/imobi-report-opiniao/a-reforma-tributaria-bateu-a-porta-das-imobiliarias-e-a-nota-fiscal-e-apenas-o-comeco/"
+     }
+    ]
+   },
+   {
+    "titulo": "Um obstáculo à produtividade",
+    "texto": "Gruas na cidade de São Paulo sofrem restrições injustificadas Com a redução da escala de trabalho, a utilização de gruas para elevar e movimentar cargas nas obras de edificações será ainda mais necessária.",
+    "fontes": [
+     {
+      "nome": "SindusCon-SP",
+      "url": "https://sindusconsp.com.br/um-obstaculo-a-produtividade/"
      }
     ]
    }
   ]
  },
- "itens": [
-  {
-   "fonte": "SindusCon-SP",
-   "titulo": "Como cuidar da pele neste verão",
-   "url": "https://sindusconsp.com.br/como-cuidar-da-pele-neste-verao/",
-   "data": "17/12"
-  },
-  {
-   "fonte": "Secovi-SP",
-   "titulo": "Redução da Jornada: ausência de resposta do Sindicato Laboral não impede a aplicação das novas regras",
-   "url": "https://secovi.com.br/reducao-da-jornada-ausencia-de-resposta-do-sindicato-laboral-nao-impede-a-aplicacao-das-novas-regras/",
-   "data": "17/12"
-  },
-  {
-   "fonte": "CBIC",
-   "titulo": "Deu na mídia: Presidente da CBIC aborda desafios da escala 5&#215;2 na Jovem Pan News",
-   "url": "https://cbic.org.br/deu-na-midia-em-entrevista-a-jovem-pan-news-eduardo-aroeira-destaca-desafios-da-implementacao-da-escala-5x2/",
-   "data": "17/12"
-  },
-  {
-   "fonte": "Secovi-SP",
-   "titulo": "Emenda Constitucional 141/2026 – Redução da jornada – Orientações às empresas de São José dos Campos, São José do Rio Preto e Presidente Prudente",
-   "url": "https://secovi.com.br/emenda-constitucional-141-2026-reducao-da-jornada-orientacoes-as-empresas-de-sao-jose-dos-campos-sao-jose-do-rio-preto-e-presidente-prudente/",
-   "data": "17/12"
-  },
-  {
-   "fonte": "Imobi Report",
-   "titulo": "Clube de benefícios conecta clientes de imobiliária a comerciantes locais",
-   "url": "https://imobireport.com.br/aluguel/clube-de-beneficios-conecta-clientes-de-imobiliaria-a-comerciantes-locais/",
-   "data": "17/12"
-  }
- ]
+ "itens": []
 }
