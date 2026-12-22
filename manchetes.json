@@ -1,59 +1,32 @@
 {
- "atualizado": "21/12 23h03",
- "janela": 3,
+ "atualizado": "22/12 12h57",
+ "janela": 1,
  "resumo": {
-  "data": "21/12/2026",
-  "hora": "23h03",
-  "periodo": "sexta a domingo",
+  "data": "22/12/2026",
+  "hora": "12h57",
+  "periodo": "ontem",
   "itens": [
    {
-    "titulo": "CCFGTS reduz juros e amplia tetos",
-    "texto": "Valor máximo de aquisição, faixas 1 e 2: R$ 290 mil O Conselho Curador do FGTS, em reunião extraordinária realizada em 17 de dezembro, aprovou o aumento dos limites de aquisição dos imóveis nas…",
+    "titulo": "Em reunião promovida pela CBIC, Ministério das Cidades projeta 3 milhões de contratações no Minha Casa, Minha Vida",
+    "texto": "O Minha Casa, Minha Vida deve atingir a marca de 3 milhões de unidades habitacionais contratadas até o fim de dezembro.",
     "fontes": [
      {
-      "nome": "SindusCon-SP",
-      "url": "https://sindusconsp.com.br/ccfgts-reduz-juros-e-amplia-tetos-2/"
+      "nome": "CBIC",
+      "url": "https://cbic.org.br/em-reuniao-promovida-pela-cbic-ministerio-das-cidades-projeta-3-milhoes-de-contratacoes-no-minha-casa-minha-vida/"
      }
     ]
    },
    {
-    "titulo": "Reforma tributária deve mudar mapa dos galpões logísticos no país, avalia CEO da Log",
-    "texto": "Sergio Fischer diz que falta galpão no Brasil, aponta o Nordeste como principal oportunidade e prevê novas altas dos aluguéis em 2027 The post Reforma tributária deve mudar mapa dos galpões logísticos no país, avalia CEO da Log appeared first on InfoMoney .",
+    "titulo": "FIIs compram recorde de R$ 32,2 bi em imóveis em 2026, com galpões em falta",
+    "texto": "Vacância de galpões caiu de 22,2% em 2016 para 4,8%, segundo a CBRE; escritórios de alto padrão em SP se recuperam, e energia limita data centers The post FIIs compram recorde de R$ 32,2 bi em imóveis em 2026, com galpões em falta appeared first on InfoMoney .",
     "fontes": [
      {
       "nome": "InfoMoney",
-      "url": "https://www.infomoney.com.br/onde-investir/reforma-tributaria-deve-mudar-mapa-dos-galpoes-logisticos-no-pais-avalia-ceo-da-log/"
-     }
-    ]
-   },
-   {
-    "titulo": "As mais lidas do Imobi Report em 2026",
-    "texto": "O mercado imobiliário foi impactado por diversos eventos e mudanças ao longo de 2026.",
-    "fontes": [
-     {
-      "nome": "Imobi Report",
-      "url": "https://imobireport.com.br/imobiliario/as-mais-lidas-do-imobi-report-em-2026/"
-     }
-    ]
-   },
-   {
-    "titulo": "A Reforma Tributária bateu à porta das imobiliárias. E a nota fiscal é apenas o começo",
-    "texto": "Se você é dono de imobiliária, guarde esta data: 1º de janeiro de 2027.",
-    "fontes": [
-     {
-      "nome": "Imobi Report",
-      "url": "https://imobireport.com.br/imobi-report-opiniao/a-reforma-tributaria-bateu-a-porta-das-imobiliarias-e-a-nota-fiscal-e-apenas-o-comeco/"
+      "url": "https://www.infomoney.com.br/onde-investir/fiis-batem-recorde-de-compras-em-mercado-imobiliario-aquecido-diz-cbre/"
      }
     ]
    }
   ]
  },
- "itens": [
-  {
-   "fonte": "SindusCon-SP",
-   "titulo": "Um obstáculo à produtividade",
-   "url": "https://sindusconsp.com.br/um-obstaculo-a-produtividade/",
-   "data": "18/12"
-  }
- ]
+ "itens": []
 }
