@@ -1,11 +1,22 @@
 {
- "atualizado": "26/12 11h59",
+ "atualizado": "26/12 12h13",
  "janela": 1,
  "resumo": {
   "data": "26/12/2026",
-  "hora": "11h59",
+  "hora": "12h13",
   "periodo": "ontem",
-  "itens": []
+  "itens": [
+   {
+    "titulo": "Um ano marcado pela resiliência",
+    "texto": "PIB da construção cresceu, apesar das adversidades que o setor enfrentou A indústria da construção enfrentou expressivas adversidades à sua expansão em 2026, como a escassez de mão de obra, a elevação de seus custos e os juros altos.",
+    "fontes": [
+     {
+      "nome": "SindusCon-SP",
+      "url": "https://sindusconsp.com.br/um-ano-marcado-pela-resiliencia/"
+     }
+    ]
+   }
+  ]
  },
  "itens": []
 }
