@@ -1,10 +1,10 @@
 {
- "atualizado": "27/12 20h42",
- "janela": 1,
+ "atualizado": "28/12 16h14",
+ "janela": 3,
  "resumo": {
-  "data": "27/12/2026",
-  "hora": "20h42",
-  "periodo": "ontem",
+  "data": "28/12/2026",
+  "hora": "16h14",
+  "periodo": "sexta a domingo",
   "itens": [
    {
     "titulo": "Comprar imóvel em 2027: mais chance de negociar preço, mas juros seguem altos",
@@ -13,6 +13,16 @@
      {
       "nome": "InfoMoney",
       "url": "https://www.infomoney.com.br/minhas-financas/2027-sera-o-ano-para-comprar-seu-imovel-veja-o-que-esperar-dos-precos-e-juros/"
+     }
+    ]
+   },
+   {
+    "titulo": "Um ano marcado pela resiliência",
+    "texto": "PIB da construção cresceu, apesar das adversidades que o setor enfrentou A indústria da construção enfrentou expressivas adversidades à sua expansão em 2026, como a escassez de mão de obra, a elevação de seus custos e os juros altos.",
+    "fontes": [
+     {
+      "nome": "SindusCon-SP",
+      "url": "https://sindusconsp.com.br/um-ano-marcado-pela-resiliencia/"
      }
     ]
    }
