@@ -1,11 +1,32 @@
 {
- "atualizado": "29/12 22h16",
+ "atualizado": "30/12 13h18",
  "janela": 1,
  "resumo": {
-  "data": "29/12/2026",
-  "hora": "22h16",
+  "data": "30/12/2026",
+  "hora": "13h18",
   "periodo": "ontem",
-  "itens": []
+  "itens": [
+   {
+    "titulo": "Ofertas de FIIs crescem 34%, mas captação fica estável: 5 gráficos contam a história",
+    "texto": "Levantamento do InfoMoney aponta 479 ofertas registradas até 29 de dezembro; 150 seguem em andamento e podem elevar o volume efetivamente captado em 2027 The post Ofertas de FIIs crescem 34%, mas captação fica estável: 5 gráficos contam a história appeared first on InfoMoney .",
+    "fontes": [
+     {
+      "nome": "InfoMoney",
+      "url": "https://www.infomoney.com.br/onde-investir/fiis-ofertas-153-bilhoes-captacao-2026/"
+     }
+    ]
+   },
+   {
+    "titulo": "FII GARE11 turbina carteira de escritórios em Brasília com compra de R$ 307 milhões",
+    "texto": "Imóveis em Brasília estão integralmente locados à BB Tecnologia e Serviços, à CASSI e ao Governo do Distrito Federal; gestão estima rentabilidade corrente de 11,2% ao ano nos primeiros cinco anos The…",
+    "fontes": [
+     {
+      "nome": "InfoMoney",
+      "url": "https://www.infomoney.com.br/onde-investir/gare11-compra-edificios-brasilia-307-milhoes/"
+     }
+    ]
+   }
+  ]
  },
  "itens": []
 }
