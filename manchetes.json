@@ -1,22 +1,11 @@
 {
- "atualizado": "01/01 22h10",
+ "atualizado": "02/01 12h31",
  "janela": 1,
  "resumo": {
-  "data": "01/01/2027",
-  "hora": "22h10",
+  "data": "02/01/2027",
+  "hora": "12h31",
   "periodo": "ontem",
-  "itens": [
-   {
-    "titulo": "Só os FIIs de \"papel\" fecharam 2026 no azul — e dois gigantes explicam parte da alta",
-    "texto": "KNCR11 e KNIP11, que somam quase 15% do Ifix, ajudam a sustentar o resultado positivo; mediana dos fundos de \"papel\" ficou negativa em 3,33%, enquanto nenhum segmento de \"tijolo\" avançou The post Só…",
-    "fontes": [
-     {
-      "nome": "InfoMoney",
-      "url": "https://www.infomoney.com.br/onde-investir/desempenho-fiis-setores-2026-papel-tijolo/"
-     }
-    ]
-   }
-  ]
+  "itens": []
  },
  "itens": []
 }
