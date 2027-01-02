@@ -1,11 +1,32 @@
 {
- "atualizado": "02/01 12h31",
+ "atualizado": "02/01 12h45",
  "janela": 1,
  "resumo": {
   "data": "02/01/2027",
-  "hora": "12h31",
+  "hora": "12h45",
   "periodo": "ontem",
-  "itens": []
+  "itens": [
+   {
+    "titulo": "Construção espera crescimento modesto",
+    "texto": "Juros, escassez de mão de obra e custos elevados desafiarão o setor O ano que se inicia já vem repleto de desafios para a indústria da construção.",
+    "fontes": [
+     {
+      "nome": "SindusCon-SP",
+      "url": "https://sindusconsp.com.br/construcao-espera-crescimento-modesto/"
+     }
+    ]
+   },
+   {
+    "titulo": "Em dezembro, Custo Unitário Básico (CUB) da construção paulista sobe 0,11%",
+    "texto": "Variação foi superior à registrada em novembro; custo dos materiais recuou 0,03% no mês, aponta SindusCon-SP O Custo Unitário Básico (CUB) da construção civil no Estado de São Paulo, referente ao mês…",
+    "fontes": [
+     {
+      "nome": "SindusCon-SP",
+      "url": "https://sindusconsp.com.br/em-dezembro-custo-unitario-basico-cub-da-construcao-paulista-sobe-011/"
+     }
+    ]
+   }
+  ]
  },
  "itens": []
 }
